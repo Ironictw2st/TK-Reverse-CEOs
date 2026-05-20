@@ -1,0 +1,9 @@
+key	description
+#ceo_trigger_behaviour_enums_tables;0;ceo_db/ceo_trigger_behaviour_enums_tables/data__	
+all_ceos_and_spawners	Target all CEOs and Spawners with no restrictions
+ceos_and_spawners_with_ceos_that_are_equipped	Target only CEOs which are equipped on the object
+ceos_and_spawners_with_ceos_that_exist	Target only CEOs which are active on the object.
+spawners_and_spawn_regardless_of_anti_ceos	Target CEOs, ignoring anti-trait behaviour.
+spawners_that_can_get_points_and_spawn	Only target Spawners which can create a CEO when points are added.
+spawners_with_ceos_that_dont_exist	Target only Spawners where the CEO doesn't already exist.
+spawners_with_ceos_that_dont_exist_avoiding_anti_ceo	Spawn new CEOs, avoiding their anti-CEOs

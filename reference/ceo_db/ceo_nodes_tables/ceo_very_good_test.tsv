@@ -1,0 +1,4 @@
+key	ceo_effect_list	point_change_per_turn_if_active	title	description	icon_path	opinion_topic_modifier
+#ceo_nodes_tables;0;ceo_db/ceo_nodes_tables/ceo_very_good_test						
+3k_main_ceo_career_historical_very_good_test	3k_main_ceo_career_historical_very_good_test	0	placeholder	placeholder		
+3k_main_ancilliary_armour_very_good_test_armour_unique	3k_main_ancilliary_armour_very_good_test_armour_unique	0	placeholder	placeholder	armours/3k_main_ancillary_metal_armour_unique.png	

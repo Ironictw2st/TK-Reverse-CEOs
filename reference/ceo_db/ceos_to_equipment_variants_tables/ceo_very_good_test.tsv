@@ -1,0 +1,3 @@
+ceos_key	game_mode	male_vmd	female_vmd	armour	primary_melee_weapon	shield	primary_missile_weapon	mount	man_animation	mount_animation	secondary_weapon_animation	remap_general_unit_to_hero_unit	priority	autonomous_rider_group	ground_type_stat_effect_group
+#ceos_to_equipment_variants_tables;0;ceo_db/ceos_to_equipment_variants_tables/ceo_very_good_test															
+3k_main_ancilliary_armour_very_good_test_armour_unique				3k_ytr_hero_scholar_unique								false	1		

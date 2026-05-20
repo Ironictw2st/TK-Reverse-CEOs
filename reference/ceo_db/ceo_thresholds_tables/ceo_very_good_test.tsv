@@ -1,0 +1,4 @@
+key	ceo	point_threshold_to_activate	point_theshold_to_destroy	starting_points	max_points	resets_to_starting_points_when_deactivated
+#ceo_thresholds_tables;0;ceo_db/ceo_thresholds_tables/ceo_very_good_test						
+3k_main_ceo_career_historical_very_good_test	3k_main_ceo_career_historical_very_good_test	1	0	1	1	false
+3k_main_ancilliary_armour_very_good_test_armour_unique	3k_main_ancilliary_armour_very_good_test_armour_unique	1	0	1	1	false

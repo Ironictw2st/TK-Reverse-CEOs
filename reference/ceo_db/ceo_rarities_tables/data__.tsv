@@ -1,0 +1,6 @@
+key	rarity_value	rarity_name
+#ceo_rarities_tables;0;ceo_db/ceo_rarities_tables/data__		
+common	1	Common
+exceptional	3	Exceptional
+refined	2	Refined
+unique	4	Unique

@@ -1,0 +1,134 @@
+key	location	title	description	icon_path	sort_order
+#ceo_equipped_set_bonuses_tables;0;ceo_db/ceo_equipped_set_bonuses_tables/data__					
+3k_dlc04_item_set_factional_lu_zhi_authority	faction_equipment	Authority	"It is the learned person who leads the people."		0
+3k_dlc04_item_set_factional_lu_zhi_authority_locked	faction_equipment	Authority	"It is the learned person who leads the people."		0
+3k_dlc04_item_set_factional_lu_zhi_cunning	faction_equipment	Cunning	"Those who cannot learn from history are doomed to repeat it."		0
+3k_dlc04_item_set_factional_lu_zhi_cunning_locked	faction_equipment	Cunning	"Those who cannot learn from history are doomed to repeat it."		0
+3k_dlc04_item_set_factional_lu_zhi_expertise	faction_equipment	Expertise	"The expert never tires in their training."		0
+3k_dlc04_item_set_factional_lu_zhi_expertise_locked	faction_equipment	Expertise	"The expert never tires in their training."		0
+3k_dlc04_item_set_factional_lu_zhi_instinct	faction_equipment	Instinct	"Instinct is good, knowledge and instinct is better."		0
+3k_dlc04_item_set_factional_lu_zhi_instinct_locked	faction_equipment	Instinct	"Instinct is good, knowledge and instinct is better."		0
+3k_dlc04_item_set_factional_lu_zhi_resolve	faction_equipment	Resolve	"Reading of the toils of others, make you appreciate life all the more."		0
+3k_dlc04_item_set_factional_lu_zhi_resolve_locked	faction_equipment	Resolve	"Reading of the toils of others make you appreciate life all the more."		0
+3k_dlc05_item_set_dragon_warriors	character_equipment	Dragon Warriors		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_dragon_warriors.png	4
+3k_dlc05_item_set_factional_lu_bu_bandits_and_rogues	faction_equipment	Bandits & Rogues	"Villains to a man, but they do it with such impeccable panache."	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_bandits_and_rogues.png	5
+3k_dlc05_item_set_factional_lu_bu_bruisers_and_brawlers	faction_equipment	Bruisers & Brawlers	"Not much of a brain between them, but they most certainly can fight!"	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_bruisers_and_brawlers.png	6
+3k_dlc05_item_set_factional_lu_bu_cousins_in_arms	faction_equipment	Cousins-in-Arms	What they lack in familial warmth, they make up for with martial synergy.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_cousins_in_arms.png	1
+3k_dlc05_item_set_factional_lu_bu_father_figures	faction_equipment	Father Figures	Fathers influence all children with their presence, their lack thereof, and everything inbetween.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_father_figures.png	0
+3k_dlc05_item_set_factional_lu_bu_five_elites	faction_equipment	Five Elites	"When one elite simply won't do."	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_the_five_elites.png	7
+3k_dlc05_item_set_factional_lu_bu_great_strategists	faction_equipment	Great Strategists	"The art of war is as the art of life. Proceed to fast or too slow, and you will come to ruin."	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_great_strategists.png	9
+3k_dlc05_item_set_factional_lu_bu_northern_defenders	faction_equipment	Northern Defenders	Determined bulwarks of the northern territories. Under no circumstances to be mistaken for the Warriors of the South.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_northern_defenders.png	8
+3k_dlc05_item_set_factional_lu_bu_scholars	faction_equipment	Scholars	"Aha. That is not correct, because according to the encyclopaedia of…"	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_scholars.png	10
+3k_dlc05_item_set_factional_lu_bu_setting_suns	faction_equipment	Setting Suns	Sometimes, the sons are indeed damned by the sins of the father…	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_setting_suns.png	4
+3k_dlc05_item_set_factional_lu_bu_sworn_brothers	faction_equipment	Sworn Brothers	What these warriors share, let no blade nor storm rend asunder.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_three_sworn_brothers.png	3
+3k_dlc05_item_set_factional_lu_bu_three_kingdoms	faction_equipment	Three Kingdoms	Great lords and masters of the land, brough to heel by one far more talented and capable.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_three_kingdoms.png	2
+3k_dlc05_item_set_factional_lu_bu_tiger_generals	faction_equipment	Tiger Generals	Five renowned warriors, their prowess supposedly unmatched. Until now.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_tiger_generals.png	12
+3k_dlc05_item_set_factional_lu_bu_traitors_of_chang'an	faction_equipment	Traitors of Chang'an	Those who would cast out their saviour and heir-presumptive soon enough find themselves at his mercy.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_traitors_of_changan.png	11
+3k_dlc05_item_set_factional_lu_bu_warriors_of_the_south	faction_equipment	Warriors of the South	Stalwart and proud warriors of the southlands. Absolutely never to be confused with the Northern Defenders.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_warriors_of_the_south.png	13
+3k_dlc05_item_set_factional_lu_bu_yellow_turbans	faction_equipment	Yellow Turbans	A noble ideal, perhaps, soured into violent revolution, and silenced by the blade of the worthy.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_yellow_turbans.png	15
+3k_dlc05_item_set_factional_lu_bu_yuan_clan	faction_equipment	Yuan Clan	A great lineage, brought low by arrogance, disinclination, and the strength of a peerless warrior.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_yuan_clan.png	14
+3k_dlc05_item_set_generals_who_subdue_the_world	character_equipment	Generals Who Subdue the World		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_generals_who_subdue_the_world.png	5
+3k_dlc05_item_set_gennerals_who_supports_the_state	character_equipment	Generals Who Support the State		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_gennerals_who_supports_the_state.png	6
+3k_dlc05_item_set_incorrupt_officials	character_equipment	Incorrupt Officials		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_incorrupt_officials.png	2
+3k_dlc05_item_set_infamous_bandits	character_equipment	Infamous Bandits		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_infamous_bandits.png	3
+3k_dlc05_item_set_lords_of_the_elements	character_equipment	Lords of the Elements		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_lords_of_the_elements.png	7
+3k_dlc05_item_set_men_of_merit	character_equipment	Men of Merit		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_men_of_merit.png	1
+3k_dlc05_item_set_protectors_of_the_army	character_equipment	Protectors of the Army		UI/skins/default/3k_dlc05_ranks_and_titles_item_set_protectors_of_the_army.png	0
+3k_dlc05_item_set_sun_ce_ambition_achieve_bandits_and_murders	faction_equipment	Bandits & Murderers	Before the dynasty can be established, scores must be settled.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_bandits_and_murders.png	10
+3k_dlc05_item_set_sun_ce_ambition_achieve_the_little_conqueror	faction_equipment	The Little Conqueror	By bravely leading from the front and his lightning conquest of the south, Sun Ce was by many compared to the great warrior-king Xiang Yu.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_the_little_conqueror.png	4
+3k_dlc05_item_set_sun_ce_ambition_fulfil_zhou_yu_ambition	faction_equipment	Secure Zhou Yu's ambition	Zhou Yu understood the importance of the Jing province. From its advantageous position, one may march on the great plains or the Riverland's with impunity.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_zhou_yus_ambition.png	12
+3k_dlc05_item_set_sun_ce_ambition_recruit_four_warriors_of_china	faction_equipment	Lady Sun's Guards	For her own security, Lady Sun established a guard of fierce fighting women.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_ladys_uns_guards.png	9
+3k_dlc05_item_set_sun_ce_ambition_recruit_governors_and_scholars	faction_equipment	Governors & Scholars	After having expanded his domain to the corners of the land, Sun Ce began to treat learned and virtuous men with the utmost respect.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_governors_and_scholars.png	8
+3k_dlc05_item_set_sun_ce_ambition_recruit_grandmasters	faction_equipment	Grandmasters	By learning from the wise and worthy masters, one is driven to give their all, and then more.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_grandmasters.png	14
+3k_dlc05_item_set_sun_ce_ambition_recruit_legacy_of_sun_ce	faction_equipment	Legacy of Sun Ce	Sun Ce's greatest fear was not fulfilling his father ambition of establishing a Sun Dynasty.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_legacy_of_sun_ce.png	13
+3k_dlc05_item_set_sun_ce_ambition_recruit_old_guard	faction_equipment	The Old Guard	With just a piece of stone, Sun Ce was able to inherit his father's dauntless commanders.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_old_guard.png	5
+3k_dlc05_item_set_sun_ce_ambition_recruit_young_guard	faction_equipment	Next Generation	To secure the dynasty's future, one most find capable generals before their talent is noticed by others.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_next_generation.png	6
+3k_dlc05_item_set_sun_ce_ambition_secure_kuaiji	faction_equipment	Secure Campaign Provisions	No army can march on an empty stomach. By controlling Kuaji they could march forever.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_provisions_for_the_campaign.png	3
+3k_dlc05_item_set_sun_ce_ambition_secure_the_heartland	faction_equipment	Secure the Mountains	Sun Ce, having been called to action in a dream, promised to restore this mountain temple.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	0
+3k_dlc05_item_set_sun_ce_ambition_secure_the_homestead	faction_equipment	Secure the Homestead	Returning to Sun Jian's first seat of power is like coming back to one's true home.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_homestead.png	11
+3k_dlc05_item_set_sun_ce_ambition_secure_the_middle_yangtze	faction_equipment	Secure the middle Yangtze	The Yangtze, more than any nation, holds the flow between north and south. The one who controls the Yangtze, then, controls China.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_middle_yangtze.png	1
+3k_dlc05_item_set_sun_ce_ambition_secure_wu	faction_equipment	Secure the Base Resources	Riches lay strewn about, unattended, at the mouth of the Yangtze, like so many coins in a busy market, waiting to be taken…	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_base_resources.png	2
+3k_dlc05_item_set_sun_ce_ambition_the_southern_threat	faction_equipment	The Road to Emperorship	Its name and greatness will echo throughout history: The Kingdom Of Wu.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_road_to_emperorship.png	15
+3k_dlc06_item_set_heart_of_courage_1	character_equipment	Heart of Courage [I]	Until our last breath.		0
+3k_dlc06_item_set_heart_of_courage_2	character_equipment	Heart of Courage [II]	Until our last breath.		0
+3k_ironic_item_set_amongst_men	character_equipment	Amongst Men	placeholder		0
+3k_ironic_item_set_scripture_of_rice	character_equipment	placeholder	placeholder		0
+3k_main_ceo_set_liu_bei_unity_capitals	faction_equipment	The Imperial Capitals	The Eastern and Western Capitals, forever corrupted by sinister officials. Both must be saved and revitalised.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_road_to_emperorship.png	15
+3k_main_ceo_set_liu_bei_unity_five_tiger_generals	faction_equipment	Five Tiger Generals	The pinnacles of unyielding loyalty and bravery to a revitalised Han.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_tiger_generals.png	11
+3k_main_ceo_set_liu_bei_unity_jing_1	faction_equipment	Migratory Maneuvre	Not every strategy goes according to plan. One must always adapt to ensure survival and a chance to rebuild.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_traitors_of_changan.png	6
+3k_main_ceo_set_liu_bei_unity_jing_2	faction_equipment	Stable Foothold	A stable foothold is a must. Xu may not have been the place for you, but Jing will surely be a spring board towards all directions.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_grandmasters.png	7
+3k_main_ceo_set_liu_bei_unity_leader	faction_equipment	Path to Unity	By his resolve to ensure peace in his time, Liu Bei must grow as a worthy warlord in this time of chaos to achieve such a path.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_setting_suns.png	0
+3k_main_ceo_set_liu_bei_unity_memories	faction_equipment	Childhood Memories	A return to the past when fun and carefree times were more prominent.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_legacy_of_sun_ce.png	14
+3k_main_ceo_set_liu_bei_unity_overcoming_fears	faction_equipment	Overcome Hurdles	Hurdles must be overcome in order to ensure peace.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_old_guard.png	2
+3k_main_ceo_set_liu_bei_unity_peach_garden	faction_equipment	Oath of the Peach Garden	This oath sworn by these three strangers binds them ever stronger than the bonds of blood. Now they are sworn forever as brothers, until death does them apart.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_three_sworn_brothers.png	1
+3k_main_ceo_set_liu_bei_unity_pengcheng	faction_equipment	Rescue the Temple	Pengcheng holds one of the most esteemed temples. It must be rescued from the clutches of yellow turban rebels and ambitious warmongers.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	3
+3k_main_ceo_set_liu_bei_unity_shu_1	faction_equipment	Ancestral Homecoming	It is time for a distant descendant of the Liu to return home and revitalise the dying Han.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_homestead.png	8
+3k_main_ceo_set_liu_bei_unity_shu_2	faction_equipment	Ancestral Heartlands	With Shu secured, the road to unity is getting ever closer.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_three_kingdoms.png	9
+3k_main_ceo_set_liu_bei_unity_strategists	faction_equipment	Grand Strategists	A leader not only should acquire abled strategists but also the willingness to listen to their counsel.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_governors_and_scholars.png	10
+3k_main_ceo_set_liu_bei_unity_warriors_of_jing	faction_equipment	Warriors of Jing	With this famed warriors from Jing, the bonds of unity of peace further strengthens.	UI/skins/default/dlc05_lubu_greatest_warrior_trophy_bruisers_and_brawlers.png	13
+3k_main_ceo_set_liu_bei_unity_wives	faction_equipment	Idealist's Love Life	Liu Bei's charisma can draw in more than one woman.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_ladys_uns_guards.png	12
+3k_main_ceo_set_liu_bei_unity_xu_1	faction_equipment	From Humble Beginnings	You began as an individual without land to call home. Xu is a vast place with many friendly towards you.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_provisions_for_the_campaign.png	4
+3k_main_ceo_set_liu_bei_unity_xu_2	faction_equipment	Securing a Province	Securing Xu would be a major step towards your desire of unity.	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_base_resources.png	5
+3k_main_ceo_set_liu_yu_ancient_capital	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_three_kingdoms.png	2
+3k_main_ceo_set_liu_yu_backbone	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_base_resources.png	0
+3k_main_ceo_set_liu_yu_di_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_bruisers_and_brawlers.png	10
+3k_main_ceo_set_liu_yu_di_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	9
+3k_main_ceo_set_liu_yu_han_emperors	faction_equipment	placeholder	placeholder	UI/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_road_to_emperorship.png	1
+3k_main_ceo_set_liu_yu_qiang_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_northern_defenders.png	12
+3k_main_ceo_set_liu_yu_qiang_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	11
+3k_main_ceo_set_liu_yu_wuhuan_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_bandits_and_rogues.png	4
+3k_main_ceo_set_liu_yu_wuhuan_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_traitors_of_changan.png	3
+3k_main_ceo_set_liu_yu_xianbei_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_bandits_and_murders.png	8
+3k_main_ceo_set_liu_yu_xianbei_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	7
+3k_main_ceo_set_liu_yu_xiliang_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_father_figures.png	14
+3k_main_ceo_set_liu_yu_xiliang_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	13
+3k_main_ceo_set_liu_yu_xiongnu_characters	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_lubu_greatest_warrior_trophy_northern_defenders.png	6
+3k_main_ceo_set_liu_yu_xiongnu_regions	faction_equipment	placeholder	placeholder	ui/skins/default/dlc05_sun_ce_legacy_of_wu_trophy_secure_the_mountains.png	5
+3k_main_item_set_ancient_sight	character_equipment	Ancient Sight	One can only see the future by looking at the past.		0
+3k_main_item_set_bookkeeper	character_equipment	Bookkeeper	Exhaustive records help to make sense of the chaos.		0
+3k_main_item_set_celestial_fury	character_equipment	Celestial Fury	The heavens themselves will punish the unjust.		0
+3k_main_item_set_celestial_fury2	character_equipment	Celestial Fury	The heavens themselves will punish the unjust.		0
+3k_main_item_set_commander_of_the_masses	character_equipment	Commander of the Masses	The masses are power's mighty rock.		0
+3k_main_item_set_constellation	character_equipment	Constellation	Read the stars and know the lands.		0
+3k_main_item_set_dragons_storm	character_equipment	Dragon's Storm	None can weather the dragon's wrath.		0
+3k_main_item_set_earthwatcher	character_equipment	Earthwatcher	Watch for the sphere's fall...		0
+3k_main_item_set_enginesmith	character_equipment	Enginesmith	Some skills can only come from experience.		0
+3k_main_item_set_essence_of_sun_tzu	character_equipment	Essence of Sun Tzu	"The supreme art of war is to subdue the enemy without fighting."		0
+3k_main_item_set_expert_of_academies	character_equipment	Expert of Academies	One must master all forms of learning.		0
+3k_main_item_set_expert_of_barracks	character_equipment	Expert of Barracks	Train day and night, fight seldomly.		0
+3k_main_item_set_expert_of_farms	character_equipment	Expert of Farms	When war is done, turn the swords into ploughshares.		0
+3k_main_item_set_expert_of_the_palace	character_equipment	Expert of the Palace	Everything radiates from the centre.		0
+3k_main_item_set_expert_of_workshops	character_equipment	Expert of Workshops	Strike, and mould the metal.		0
+3k_main_item_set_fireborn	character_equipment	Fireborn	Those forged in flame burn the brightest.		0
+3k_main_item_set_garb_of_the_first_sage	character_equipment	Garb of the First Sage	Knowledge rests heavy on the shoulders.		0
+3k_main_item_set_hand_of_the_king	character_equipment	Hand of the King	A weak ruler needs a strong hand.		0
+3k_main_item_set_harvester_of_tomorrow	character_equipment	Harvester of Tomorrow	To understand heaven, one must understand humanity.		0
+3k_main_item_set_heavenly_flight	character_equipment	Heavenly Flight	Strike true, strike fast.		0
+3k_main_item_set_hidden_stratagem	character_equipment	Hidden Stratagem	An enemy unaware is simply prey.		0
+3k_main_item_set_knowledge_of_heaven	character_equipment	Knowledge of Heaven	The will of heaven governs all men.		0
+3k_main_item_set_lord_of_fire	character_equipment	Lord of Fire	Dance as the flames.		0
+3k_main_item_set_mandate_of_war	character_equipment	Mandate of War	"He who desires peace, must prepare for war."		0
+3k_main_item_set_martial_law	character_equipment	Martial Law	Balance between civil and military affairs.		0
+3k_main_item_set_military_law	character_equipment	Military Law	Balance between civil and military affairs.		0
+3k_main_item_set_mobiliser	character_equipment	Mobiliser	Be ready for anything.		0
+3k_main_item_set_monopoly	character_equipment	Monopoly	Keep the gold flowing.		0
+3k_main_item_set_nature's_guidance	character_equipment	Nature's Guidance	One can see much by looking to nature.		0
+3k_main_item_set_orator	character_equipment	Orator	There is a magic to one who commands attention.		0
+3k_main_item_set_peoples_justice	character_equipment	People's Justice	From law comes order.		0
+3k_main_item_set_perfection	character_equipment	Perfection	Simply the best.		0
+3k_main_item_set_preservation	character_equipment	Preservation	Never allow a blade to rust.		0
+3k_main_item_set_raiment_of_nobility	character_equipment	Raiment of Nobility	The mantle of excellence.		0
+3k_main_item_set_scholar_of_the_future	character_equipment	Scholar of the Future	Cast the shells... I shall speak your future.		0
+3k_main_item_set_shadow_runner	character_equipment	Shadow Runner	Cast no shadow.		0
+3k_main_item_set_spirit_of_agriculture	character_equipment	Spirit of Agriculture	Sow in the spring, reap in the autumn.		0
+3k_main_item_set_tacticians_design	character_equipment	Tactician's Design	The 36 Strategems, realised.		0
+3k_main_item_set_tacticians_design2	character_equipment	Tactician's Design	The 36 Strategems, realised.		0
+3k_main_item_set_tamer_of_the_earth	character_equipment	Tamer of the Earth	The earth itself will heed your call.		0
+3k_main_item_set_the_builder	character_equipment	The Builder	To create is the greatest of achievements.		0
+3k_main_item_set_the_fortress	character_equipment	The Fortress	A bastion, unassailable.		0
+3k_main_item_set_the_wall	character_equipment	The Wall	All in all...		0
+3k_main_item_set_vital_spirit	character_equipment	Vital Spirit	The essence of life.		0
+3k_mtu_item_set_changshan_zhaozilong	character_equipment	placeholder	placeholder		0
+3k_mtu_item_set_invincible	character_equipment	placeholder	placeholder		0
+3k_mtu_item_set_master_writer	character_equipment	A Master Writer	His practice became a basic principle for calligraphy.		0
+3k_mtu_item_set_sorrow_and_anger	character_equipment	Sorrow and Anger	For whatever reason, mothers love their children.		0

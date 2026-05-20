@@ -1,0 +1,4 @@
+key	exists_in_location	category	priority	turns_to_expire	point_change_per_turn_if_inactive	point_change_per_turn_while_active	provides_scripted_permissions_on_spawn	can_be_looted_post_battle	inheritance_chance	can_be_traded_in_diplomacy	can_be_stolen	rarity	can_be_unequipped	can_be_transferred_if_equipped	cannot_reequip_until_next_round_if_unequipped	equipped_in_location	point_change_per_turn_while_equipped
+#ceos_tables;0;ceo_db/ceos_tables/ceo_very_good_test																	
+3k_main_ancilliary_armour_very_good_test_armour_unique	character_ceo_manager	3k_main_ceo_category_ancillary_armour	1	0	0	0		false	0	false	false	unique	false	true	true	character_equipment	0
+3k_main_ceo_career_historical_very_good_test	character_ceo_manager	3k_main_ceo_category_career	1	0	0	0		false	0	false	false	common	false	true	true	character_equipment	0

@@ -1,0 +1,574 @@
+ceos_key	game_mode	male_vmd	female_vmd	armour	primary_melee_weapon	shield	primary_missile_weapon	mount	man_animation	mount_animation	secondary_weapon_animation	remap_general_unit_to_hero_unit	priority	autonomous_rider_group	ground_type_stat_effect_group
+#ceos_to_equipment_variants_tables;0;ceo_db/ceos_to_equipment_variants_tables/data__															
+3k_cp01_ancillary_armour_guo_jias_armour_unique				3k_cp01_hero_guo_jia_unique								false	-1		
+3k_cp01_ancillary_armour_huang_gais_armour_unique				3k_cp01_hero_huang_gai_unique								false	-1		
+3k_cp01_ancillary_armour_jia_xus_armour_unique				3k_cp01_hero_jia_xiu_unique								false	-1		
+3k_cp01_ancillary_armour_pang_tongs_armour_unique				3k_cp01_hero_pang_tong_unique								false	-1		
+3k_dlc04_ancillary_armour_diao_chans_armour_unique				3k_dlc04_hero_diao_chan_unique								false	-1		
+3k_dlc04_ancillary_armour_empress_hes_armour_unique				3k_dlc04_hero_empress_he_unique								false	-1		
+3k_dlc04_ancillary_armour_he_jins_armour_unique				3k_dlc04_hero_he_jin_unique								false	-1		
+3k_dlc04_ancillary_armour_huangfu_songs_armour_unique				3k_dlc04_hero_huangfu_song_unique								false	-1		
+3k_dlc04_ancillary_armour_lu_zhis_armour_unique				3k_dlc04_hero_lu_zhi_unique								false	-1		
+3k_dlc04_ancillary_armour_prince_liu_chongs_armour_unique				3k_dlc04_hero_prince_liu_chong_unique								false	-1		
+3k_dlc04_ancillary_armour_xun_yus_armour_unique				3k_dlc04_hero_xun_yu_unique								false	-1		
+3k_dlc04_ancillary_armour_zhang_baos_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	-1		
+3k_dlc04_ancillary_armour_zhang_jues_armour_unique				3k_dlc04_hero_zhang_jue_unique								false	-1		
+3k_dlc04_ancillary_armour_zhang_liangs_armour_unique				3k_dlc04_hero_zhang_liang_unique								false	-1		
+3k_dlc04_ancillary_mount_liu_chong	historical	3k_main_set_hero_mounts_mh_horse_liu_chong						3k_main_ancillary_mount_black_elite_historical				false	-1		
+3k_dlc04_ancillary_mount_liu_chong	romance	3k_main_set_hero_mounts_mh_horse_liu_chong						3k_main_ancillary_mount_black_elite				false	-1		
+3k_dlc04_ancillary_weapon_bow_huangfu_song_unique	romance	3k_dlc04_set_hero_weapons_chinese_bow_huangfu_song_unique	3k_dlc04_set_hero_weapons_chinese_bow_huangfu_song_unique				3k_dlc04_hero_bow_huangfu_song_unique					false	-1		
+3k_dlc04_ancillary_weapon_crossbow_prince_liu_chong_unique	romance	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique				3k_dlc04_hero_crossbow_prince_liu_chong_unique		cavalry_1h095crsbow_hero		cavalry_1h095crsbow_hero	false	-1		
+3k_dlc04_ancillary_weapon_staff_zhang_jue_unique	historical	3k_dlc04_set_hero_weapons_chinese_staff_zhang_jue_unique	3k_dlc04_set_hero_weapons_chinese_staff_zhang_jue_unique		3k_ytr_general_2h175_staff_unique							false	1		
+3k_dlc04_ancillary_weapon_staff_zhang_jue_unique	romance	3k_dlc04_set_hero_weapons_chinese_staff_zhang_jue_unique	3k_dlc04_set_hero_weapons_chinese_staff_zhang_jue_unique		3k_dlc04_hero_2h175_zhang_jue_unique				cavalry_2h175_hero			false	-1		
+3k_dlc05_ancillary_armour_yan_baihus_armour_unique				3k_dlc05_hero_yan_baihu_unique								false	-1		
+3k_dlc05_ancillary_weapon_white_tigers_claws_faction	historical	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan		3k_main_general_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_dlc05_ancillary_weapon_white_tigers_claws_faction	romance	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan		3k_main_hero_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_dlc05_ancillary_weapon_white_tigers_claws	historical	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan		3k_main_general_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_dlc05_ancillary_weapon_white_tigers_claws	romance	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan	3k_main_set_hero_weapons_chinese_dw_sword_white_tiger_yan		3k_main_hero_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_dlc05_ancilliary_armour_chen_gong_armour_unique				3k_dlc05_hero_chen_gong_unique								false	-1		
+3k_dlc05_ancilliary_armour_cheng_pu_armour_unique				3k_dlc05_hero_cheng_pu_unique								false	-1		
+3k_dlc05_ancilliary_armour_da_qiao_armour_unique				3k_dlc05_hero_da_qiao_unique								false	-1		
+3k_dlc05_ancilliary_armour_gao_shun_armour_unique				3k_dlc05_hero_gao_shun_unique								false	-1		
+3k_dlc05_ancilliary_armour_ji_ling_armour_unique				3k_dlc05_hero_ji_ling_unique								false	-1		
+3k_dlc05_ancilliary_armour_lady_bian_armour_unique				3k_dlc05_hero_lady_bian_unique								false	-1		
+3k_dlc05_ancilliary_armour_lady_mi_armour_unique				3k_dlc05_hero_lady_mi_unique								false	-1		
+3k_dlc05_ancilliary_armour_li_jue_armour_unique				3k_dlc05_hero_li_jue_unique								false	-1		
+3k_dlc05_ancilliary_armour_liu_yao_armour_unique				3k_dlc05_hero_liu_yao_unique								false	-1		
+3k_dlc05_ancilliary_armour_wang_lang_armour_unique				3k_dlc05_hero_wang_lang_unqiue								false	-1		
+3k_dlc05_ancilliary_armour_xiao_qiao_armour_unique				3k_dlc05_hero_xiao_qiao_unique								false	-1		
+3k_dlc05_ancilliary_armour_xu_shu_armour_unique				3k_dlc05_hero_xu_shu_unique								false	-1		
+3k_dlc05_ancilliary_armour_yan_yu_armour_unique				3k_dlc05_hero_yan_yu_unique								false	-1		
+3k_dlc05_ancilliary_armour_zhang_hong_armour_unique				3k_dlc05_hero_zhang_hong_unique								false	-1		
+3k_dlc05_ancilliary_armour_zhang_zhao_armour_unique				3k_dlc05_hero_zhang_zhao_unique								false	-1		
+3k_dlc05_ancilliary_armour_zhou_tai_armour_unique				3k_dlc05_hero_zhou_tai_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_ahuinan_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_dailaidongzhu_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_dongtuna_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_jinhuansanjie_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_king_duosi_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_king_meng_huo_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_king_mulu_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_king_shamoke_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_king_wutugu_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_lady_zhurong_unique				3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_mangyachang_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_medium_common		3k_dlc06_ancillary_armour_nanman_common_male	3k_dlc06_ancillary_armour_nanman_common_female	3k_dlc06_hero_medium_nanman_common								false	-1		
+3k_dlc06_ancillary_armour_nanman_medium_exceptional		3k_dlc06_ancillary_armour_nanman_exceptional_male	3k_dlc06_ancillary_armour_nanman_exceptional_female	3k_dlc06_hero_medium_nanman_exceptional								false	-1		
+3k_dlc06_ancillary_armour_nanman_medium_refined		3k_dlc06_ancillary_armour_nanman_refined_male	3k_dlc06_ancillary_armour_nanman_refined_female	3k_dlc06_hero_medium_nanman_refined								false	-1		
+3k_dlc06_ancillary_armour_nanman_medium_unique		3k_dlc06_ancillary_armour_nanman_unique_male	3k_dlc06_ancillary_armour_nanman_unique_female	3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_meng_jie_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_meng_you_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_tu_an_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_xi_ni_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_armour_nanman_yang_feng_unique		3k_dlc06_ancillary_armour_nanman_unique_male		3k_dlc06_hero_medium_nanman_unique								false	-1		
+3k_dlc06_ancillary_mount_elephant_common	historical	3k_dlc06_set_hero_mounts_chinese_elephant_common			3k_dlc06_hero_elephant_trunk_common			3k_dlc06_ancillary_mount_elephant_common_historical	elephant01_1h095_hero	elephant01		true	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_common	romance	3k_dlc06_set_hero_mounts_chinese_elephant_common			3k_dlc06_hero_elephant_trunk_common			3k_dlc06_ancillary_mount_elephant_common	elephant01_1h095_hero	elephant01		false	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_exceptional	historical	3k_dlc06_set_hero_mounts_chinese_elephant_exceptional			3k_dlc06_hero_elephant_trunk_exceptional			3k_dlc06_ancillary_mount_elephant_exceptional_historical	elephant01_1h095_hero	elephant01		true	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_exceptional	romance	3k_dlc06_set_hero_mounts_chinese_elephant_exceptional			3k_dlc06_hero_elephant_trunk_exceptional			3k_dlc06_ancillary_mount_elephant_exceptional	elephant01_1h095_hero	elephant01		false	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_refined	historical	3k_dlc06_set_hero_mounts_chinese_elephant_refined			3k_dlc06_hero_elephant_trunk_refined			3k_dlc06_ancillary_mount_elephant_refined_historical	elephant01_1h095_hero	elephant01		true	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_refined	romance	3k_dlc06_set_hero_mounts_chinese_elephant_refined			3k_dlc06_hero_elephant_trunk_refined			3k_dlc06_ancillary_mount_elephant_refined	elephant01_1h095_hero	elephant01		false	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_unique	historical	3k_dlc06_set_hero_mounts_chinese_elephant_unique			3k_dlc06_hero_elephant_trunk_unique			3k_dlc06_ancillary_mount_elephant_unique_historical	elephant01_1h095_hero	elephant01		true	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_mount_elephant_unique	romance	3k_dlc06_set_hero_mounts_chinese_elephant_unique			3k_dlc06_hero_elephant_trunk_unique			3k_dlc06_ancillary_mount_elephant_unique	elephant01_1h095_hero	elephant01		false	1	equipped_elephant_mount	3k_main_elephant
+3k_dlc06_ancillary_weapon_2h_ball_mace_king_shamoke_unique	historical	3k_dlc06_set_hero_weapons_nanman_2h_ball_mace_shamoke_unique	3k_dlc06_set_hero_weapons_nanman_2h_ball_mace_shamoke_unique		3k_main_general_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_2h_ball_mace_king_shamoke_unique	romance	3k_dlc06_set_hero_weapons_nanman_2h_ball_mace_shamoke_unique	3k_dlc06_set_hero_weapons_nanman_2h_ball_mace_shamoke_unique		3k_main_hero_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_axe_stone_common	historical	3k_dlc06_set_hero_weapons_nanman_1h_axe_stone_common	3k_dlc06_set_hero_weapons_nanman_1h_axe_stone_common		3k_dlc06_general_1h095_axe_stone_common				cavalry_1h095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_axe_stone_common	romance	3k_dlc06_set_hero_weapons_nanman_1h_axe_stone_common	3k_dlc06_set_hero_weapons_nanman_1h_axe_stone_common		3k_dlc06_hero_1h095_axe_stone_common				cavalry_1h095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_bow_king_shamoke_unique	romance	3k_dlc06_set_hero_weapons_nanman_bow_shamoke_unique	3k_dlc06_set_hero_weapons_nanman_bow_shamoke_unique				3k_dlc06_hero_bow_shamoke_unique					false	-1		
+3k_dlc06_ancillary_weapon_burning_mace_unique	historical	3k_dlc06_set_hero_weapons_nanman_2h_burning_mace_unique	3k_dlc06_set_hero_weapons_nanman_2h_burning_mace_unique		3k_dlc06_general_2h250_mace_burning_unique				cavalry_2h175burning_mace_hero			false	-1		
+3k_dlc06_ancillary_weapon_burning_mace_unique	romance	3k_dlc06_set_hero_weapons_nanman_2h_burning_mace_unique	3k_dlc06_set_hero_weapons_nanman_2h_burning_mace_unique		3k_dlc06_hero_2h250_mace_burning_unique				cavalry_2h175burning_mace_hero			false	-1		
+3k_dlc06_ancillary_weapon_machete_common	historical	3k_dlc06_set_hero_weapons_nanman_1h_machete_common	3k_dlc06_set_hero_weapons_nanman_1h_machete_common		3k_dlc06_general_1h095_machete_common				cavalry_1h095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_machete_common	romance	3k_dlc06_set_hero_weapons_nanman_1h_machete_common	3k_dlc06_set_hero_weapons_nanman_1h_machete_common		3k_dlc06_hero_1h095_machete_common				cavalry_1h095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_mixed_flint_common	historical	3k_dlc06_set_hero_weapons_nanman_dw_mixed_flint_common	3k_dlc06_set_hero_weapons_nanman_dw_mixed_flint_common		3k_dlc06_general_dw095_mixed_flint_common				cavalry_1h095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_mixed_flint_common	romance	3k_dlc06_set_hero_weapons_nanman_dw_mixed_flint_common	3k_dlc06_set_hero_weapons_nanman_dw_mixed_flint_common		3k_dlc06_hero_dw095_mixed_flint_common				cavalry_dw095axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_two_handed_axe_king_wutugu_unique	historical	3k_dlc06_set_hero_weapons_nanman_2h_axe_wutugu_unique	3k_dlc06_set_hero_weapons_nanman_2h_axe_wutugu_unique		3k_main_general_2h175_axe_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc06_ancillary_weapon_two_handed_axe_king_wutugu_unique	romance	3k_dlc06_set_hero_weapons_nanman_2h_axe_wutugu_unique	3k_dlc06_set_hero_weapons_nanman_2h_axe_wutugu_unique		3k_main_hero_2h175_axe_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc06_ancilliary_armour_li_ru_armour_unique				3k_dlc06_hero_water_li_ru_unique								false	1		
+3k_dlc06_ancilliary_armour_wei_yan_armour_unique				3k_dlc06_hero_wood_wei_yan_unique								false	1		
+3k_dlc06_ancilliary_armour_xun_you_armour_unique				3k_dlc06_hero_water_xun_you_unique								false	1		
+3k_dlc07_ancillary_armour_cao_pi_armour_unique				3k_main_hero_medium_leather_exceptional								false	-1		
+3k_dlc07_ancillary_armour_cao_ren_armour_unique				3k_dlc07_ancillary_armour_cao_ren_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_emperor_xian_armour_unique				3k_main_hero_light_tunic_exceptional								false	-1		
+3k_dlc07_ancillary_armour_fa_zheng_armour_unique				3k_dlc07_ancillary_armour_fa_zheng_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_lady_zhen_armour_unique				3k_dlc07_ancillary_armour_lady_zhen_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_liu_yan_armour_unique				3k_dlc07_ancillary_armour_liu_yan_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_wen_chou_armour_unique				3k_dlc07_ancillary_armour_wen_chou_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_yan_liang_armour_unique				3k_dlc07_ancillary_armour_yan_liang_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_yu_jin_armour_unique				3k_dlc07_ancillary_armour_yu_jin_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_yuan_shang_armour_unique				3k_dlc07_ancillary_armour_yuan_shang_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_yuan_tan_armour_unique				3k_dlc07_ancillary_armour_yuan_tan_armour_unique								false	-1		
+3k_dlc07_ancillary_armour_zhang_he_armour_unique				3k_dlc07_ancillary_armour_zhang_he_armour_unique								false	-1		
+3k_dlc07_ancillary_weapon_defence_of_levity	historical	3k_dlc07_set_hero_weapons_chinese_2h_spear_yan_liang	3k_dlc07_set_hero_weapons_chinese_2h_spear_yan_liang		3k_main_general_2h250_halberd_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc07_ancillary_weapon_defence_of_levity	romance	3k_dlc07_set_hero_weapons_chinese_2h_spear_yan_liang	3k_dlc07_set_hero_weapons_chinese_2h_spear_yan_liang		3k_main_hero_2h250_halberd_unique				cavalry_2h175axe_hero			false	-1		
+3k_dlc07_ancillary_weapon_emperor_xian_weapon_unique	historical				3k_main_general_1h095_sword_single_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_dlc07_ancillary_weapon_emperor_xian_weapon_unique	romance				3k_main_hero_1h095_sword_single_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_dlc07_ancillary_weapon_fear_and_discipline	historical	3k_dlc07_set_hero_weapons_chinese_dw_sword_yu_jin	3k_dlc07_set_hero_weapons_chinese_dw_sword_yu_jin		3k_main_general_dw095_sword_double_edge_exceptional				cavalry_dw095_hero			false	-1		
+3k_dlc07_ancillary_weapon_fear_and_discipline	romance	3k_dlc07_set_hero_weapons_chinese_dw_sword_yu_jin	3k_dlc07_set_hero_weapons_chinese_dw_sword_yu_jin		3k_main_hero_dw095_sword_double_edge_exceptional				cavalry_dw095_hero			false	-1		
+3k_dlc07_ancillary_weapon_honour_manifested	romance	3k_dlc07_set_hero_weapons_chinese_bow_cao_ren	3k_dlc07_set_hero_weapons_chinese_bow_cao_ren				3k_main_hero_bow_composite_unique					false	-1		
+3k_dlc07_ancillary_weapon_sequencer	romance	3k_dlc07_set_hero_weapons_chinese_bow_wen_chou	3k_dlc07_set_hero_weapons_chinese_bow_wen_chou				3k_main_hero_bow_composite_unique					false	-1		
+3k_dlc07_ancillary_weapon_the_rule	historical	3k_dlc07_set_hero_weapons_chinese_2h_spear_zhang_he	3k_dlc07_set_hero_weapons_chinese_2h_spear_zhang_he		3k_main_general_2h175_spear_unique				cavalry_2h175_hero			false	-1		
+3k_dlc07_ancillary_weapon_the_rule	romance	3k_dlc07_set_hero_weapons_chinese_2h_spear_zhang_he	3k_dlc07_set_hero_weapons_chinese_2h_spear_zhang_he		3k_main_hero_2h175_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_armour_cao_caos_armour_unique				3k_main_hero_cao_cao_unique								false	-1		
+3k_main_ancillary_armour_cao_chuns_armour_unique				3k_dlc05_hero_zhou_tai_unique								false	-1		
+3k_main_ancillary_armour_cao_hongs_armour_unique				3k_dlc06_hero_wood_wei_yan_unique								false	-1		
+3k_main_ancillary_armour_cao_xius_armour_unique				3k_dlc05_hero_white_tiger_yan_unique								false	-1		
+3k_main_ancillary_armour_cao_zhens_armour_unique				3k_dlc05_hero_liu_yao_unique								false	-1		
+3k_main_ancillary_armour_dian_weis_armour_unique				3k_main_hero_dian_wei_unique								false	-1		
+3k_main_ancillary_armour_dong_zhuos_armour_unique				3k_main_hero_dong_zhuo_unique								false	-1		
+3k_main_ancillary_armour_gan_nings_armour_unique				3k_main_hero_gan_ning_unique								false	-1		
+3k_main_ancillary_armour_gongsun_zans_armour_unique				3k_main_hero_gongsun_zan_unique								false	-1		
+3k_main_ancillary_armour_guan_yus_armour_unique	historical	3k_main_hero_wood_guan_yu_historical		3k_main_hero_guan_yu_unique								false	-1		
+3k_main_ancillary_armour_guan_yus_armour_unique	romance	3k_main_hero_wood_guan_yu_romance		3k_main_hero_guan_yu_unique								false	-1		
+3k_main_ancillary_armour_han_suis_armour_unique				3k_main_hero_han_sui_unique								false	-1		
+3k_main_ancillary_armour_heavy_armour_fire_extraordinary		3k_main_set_hero_armours_chinese_heavy_iron_exceptional_fire_male		3k_main_hero_heavy_iron_exceptional								false	-1		
+3k_main_ancillary_armour_heavy_armour_fire_unique		3k_main_set_hero_armours_chinese_heavy_iron_unique_fire_male		3k_main_hero_heavy_iron_unique								false	-1		
+3k_main_ancillary_armour_heavy_armour_wood_and_fire_common		3k_main_set_hero_armours_chinese_heavy_iron_common_shared_male		3k_main_hero_heavy_iron_common								false	-1		
+3k_main_ancillary_armour_heavy_armour_wood_and_fire_refined		3k_main_set_hero_armours_chinese_heavy_iron_refined_shared_male		3k_main_hero_heavy_iron_refined								false	-1		
+3k_main_ancillary_armour_heavy_armour_wood_extraordinary		3k_main_set_hero_armours_chinese_heavy_iron_exceptional_wood_male		3k_main_hero_heavy_iron_exceptional								false	-1		
+3k_main_ancillary_armour_heavy_armour_wood_unique		3k_main_set_hero_armours_chinese_heavy_iron_unique_wood_male		3k_main_hero_heavy_iron_unique								false	-1		
+3k_main_ancillary_armour_huang_zhongs_armour_unique				3k_main_hero_huang_zhong_unique								false	-1		
+3k_main_ancillary_armour_kong_rongs_armour_unique				3k_main_hero_kong_rong_unique								false	-1		
+3k_main_ancillary_armour_lady_suns_armour_unique				3k_main_hero_lady_sun_unique								false	-1		
+3k_main_ancillary_armour_light_armour_earth_extraordinary		3k_main_set_hero_armours_chinese_light_leather_partial_exceptional_earth_male	3k_main_set_hero_armours_chinese_light_leather_partial_exceptional_earth_female	3k_main_hero_light_leather_partial_exceptional								false	-1		
+3k_main_ancillary_armour_light_armour_earth_metal_and_water_common		3k_main_set_hero_armours_chinese_light_leather_partial_common_shared_male	3k_main_set_hero_armours_chinese_light_leather_partial_common_shared_female	3k_main_hero_light_leather_partial_common								false	-1		
+3k_main_ancillary_armour_light_armour_earth_metal_and_water_refined		3k_main_set_hero_armours_chinese_light_leather_partial_refined_shared_male	3k_main_set_hero_armours_chinese_light_leather_partial_refined_shared_female	3k_main_hero_light_leather_partial_refined								false	-1		
+3k_main_ancillary_armour_light_armour_earth_unique		3k_main_set_hero_armours_chinese_light_leather_partial_unique_earth_male	3k_main_set_hero_armours_chinese_light_leather_partial_unique_earth_female	3k_main_hero_light_leather_partial_unique								false	-1		
+3k_main_ancillary_armour_light_armour_metal_extraordinary		3k_main_set_hero_armours_chinese_light_leather_partial_exceptional_metal_male	3k_main_set_hero_armours_chinese_light_leather_partial_exceptional_metal_female	3k_main_hero_light_leather_partial_exceptional								false	-1		
+3k_main_ancillary_armour_light_armour_metal_unique		3k_main_set_hero_armours_chinese_light_leather_partial_unique_metal_male	3k_main_set_hero_armours_chinese_light_leather_partial_unique_metal_female	3k_main_hero_light_leather_partial_unique								false	-1		
+3k_main_ancillary_armour_liu_beis_armour_unique	historical	3k_main_hero_earth_liu_bei_historical		3k_main_hero_liu_bei_unique								false	-1		
+3k_main_ancillary_armour_liu_beis_armour_unique	romance	3k_main_hero_earth_liu_bei_romance		3k_main_hero_liu_bei_unique								false	-1		
+3k_main_ancillary_armour_liu_biaos_armour_unique				3k_main_hero_liu_biao_unique								false	-1		
+3k_main_ancillary_armour_liu_zhangs_armour_unique				3k_main_hero_liu_zhang_unique								false	-1		
+3k_main_ancillary_armour_lu_bus_armour_unique	historical	3k_main_hero_fire_lu_bu_historical		3k_main_hero_lu_bu_unique								false	-1		
+3k_main_ancillary_armour_lu_bus_armour_unique	romance	3k_main_hero_fire_lu_bu_romance		3k_main_hero_lu_bu_unique								false	-1		
+3k_main_ancillary_armour_ma_chaos_armour_unique				3k_main_hero_ma_chao_unique								false	-1		
+3k_main_ancillary_armour_ma_tengs_armour_unique				3k_main_hero_ma_teng_unique								false	-1		
+3k_main_ancillary_armour_medium_armour_earth_and_metal_common		3k_main_set_hero_armours_chinese_medium_leather_common_shared_male	3k_main_set_hero_armours_chinese_medium_leather_common_shared_female	3k_main_hero_medium_leather_common								false	-1		
+3k_main_ancillary_armour_medium_armour_earth_and_metal_refined		3k_main_set_hero_armours_chinese_medium_leather_refined_shared_male	3k_main_set_hero_armours_chinese_medium_leather_refined_shared_female	3k_main_hero_medium_leather_refined								false	-1		
+3k_main_ancillary_armour_medium_armour_earth_extraordinary		3k_main_set_hero_armours_chinese_medium_leather_exceptional_earth_male	3k_main_set_hero_armours_chinese_medium_leather_exceptional_earth_female	3k_main_hero_medium_leather_exceptional								false	-1		
+3k_main_ancillary_armour_medium_armour_earth_unique		3k_main_set_hero_armours_chinese_medium_leather_unique_earth_male	3k_main_set_hero_armours_chinese_medium_leather_unique_earth_female	3k_main_hero_medium_leather_unique								false	-1		
+3k_main_ancillary_armour_medium_armour_fire_extraordinary		3k_main_set_hero_armours_chinese_medium_iron_partial_exceptional_fire_male		3k_main_hero_medium_iron_partial_exceptional								false	-1		
+3k_main_ancillary_armour_medium_armour_fire_unique		3k_main_set_hero_armours_chinese_medium_iron_partial_unique_fire_male		3k_main_hero_medium_iron_partial_unique								false	-1		
+3k_main_ancillary_armour_medium_armour_metal_extraordinary		3k_main_set_hero_armours_chinese_medium_leather_exceptional_metal_male	3k_main_set_hero_armours_chinese_medium_leather_exceptional_metal_female	3k_main_hero_medium_leather_exceptional								false	-1		
+3k_main_ancillary_armour_medium_armour_metal_unique		3k_main_set_hero_armours_chinese_medium_leather_unique_metal_male	3k_main_set_hero_armours_chinese_medium_leather_unique_metal_female	3k_main_hero_medium_leather_unique								false	-1		
+3k_main_ancillary_armour_medium_armour_wood_and_fire_common		3k_main_set_hero_armours_chinese_medium_iron_partial_common_shared_male		3k_main_hero_medium_iron_partial_common								false	-1		
+3k_main_ancillary_armour_medium_armour_wood_and_fire_refined		3k_main_set_hero_armours_chinese_medium_iron_partial_refined_shared_male		3k_main_hero_medium_iron_partial_refined								false	-1		
+3k_main_ancillary_armour_medium_armour_wood_extraordinary		3k_main_set_hero_armours_chinese_medium_iron_partial_exceptional_wood_male		3k_main_hero_medium_iron_partial_exceptional								false	-1		
+3k_main_ancillary_armour_medium_armour_wood_unique		3k_main_set_hero_armours_chinese_medium_iron_partial_unique_wood_male		3k_main_hero_medium_iron_partial_unique								false	-1		
+3k_main_ancillary_armour_shi_xies_armour_unique				3k_dlc06_hero_water_shi_xie_unique								false	-1		
+3k_main_ancillary_armour_sima_yis_armour_unique				3k_main_hero_sima_yi_unique								false	-1		
+3k_main_ancillary_armour_strategist_light_armour_water_common		3k_main_set_hero_armours_chinese_light_tunic_common_water_male	3k_main_set_hero_armours_chinese_light_tunic_common_water_female	3k_main_hero_light_tunic_common								false	-1		
+3k_main_ancillary_armour_strategist_light_armour_water_extraordinary		3k_main_set_hero_armours_chinese_light_tunic_exceptional_water_male	3k_main_set_hero_armours_chinese_light_tunic_exceptional_water_female	3k_main_hero_light_tunic_exceptional								false	-1		
+3k_main_ancillary_armour_strategist_light_armour_water_refined		3k_main_set_hero_armours_chinese_light_tunic_refined_water_male	3k_main_set_hero_armours_chinese_light_tunic_refined_water_female	3k_main_hero_light_tunic_refined								false	-1		
+3k_main_ancillary_armour_strategist_light_armour_water_unique		3k_main_set_hero_armours_chinese_light_tunic_unique_water_male	3k_main_set_hero_armours_chinese_light_tunic_unique_water_female	3k_main_hero_light_tunic_unique								false	-1		
+3k_main_ancillary_armour_sun_ces_armour_unique				3k_main_hero_sun_ce_unique								false	-1		
+3k_main_ancillary_armour_sun_jians_armour_unique				3k_main_hero_sun_jian_unique								false	-1		
+3k_main_ancillary_armour_sun_quans_armour_unique				3k_main_hero_sun_quan_unique								false	-1		
+3k_main_ancillary_armour_taishi_cis_armour_unique				3k_main_hero_taishi_ci_unique								false	-1		
+3k_main_ancillary_armour_tao_qians_armour_unique				3k_main_hero_tao_qian_unique								false	-1		
+3k_main_ancillary_armour_xiahou_duns_armour_unique	historical	3k_main_hero_wood_xiahou_dun_historical		3k_main_hero_xiahou_dun_unique								false	-1		
+3k_main_ancillary_armour_xiahou_duns_armour_unique	romance	3k_main_hero_wood_xiahou_dun_romance		3k_main_hero_xiahou_dun_unique								false	-1		
+3k_main_ancillary_armour_xiahou_yuans_armour_unique				3k_main_hero_xiahou_yuan_unique								false	-1		
+3k_main_ancillary_armour_xu_chus_armour_unique				3k_main_hero_xu_chu_unique								false	-1		
+3k_main_ancillary_armour_xu_huangs_armour_unique				3k_main_hero_xu_huang_unique								false	-1		
+3k_main_ancillary_armour_yuan_shaos_armour_unique				3k_main_hero_yuan_shao_unique								false	-1		
+3k_main_ancillary_armour_yuan_shus_armour_unique				3k_main_hero_yuan_shu_unique								false	-1		
+3k_main_ancillary_armour_yue_jins_armour_unique				3k_main_hero_yue_jin_unique								false	-1		
+3k_main_ancillary_armour_zhang_feis_armour_unique				3k_main_hero_zhang_fei_unique								false	-1		
+3k_main_ancillary_armour_zhang_liaos_armour_unique				3k_main_hero_zhang_liao_unique								false	-1		
+3k_main_ancillary_armour_zhang_yans_armour_unique				3k_main_hero_zhang_yan_unique								false	-1		
+3k_main_ancillary_armour_zhao_yuns_armour_unique				3k_main_hero_zhao_yun_unique								false	-1		
+3k_main_ancillary_armour_zheng_jiangs_armour_unique				3k_main_hero_zheng_jiang_unique								false	-1		
+3k_main_ancillary_armour_zhou_yus_armour_unique	historical	3k_main_hero_water_zhou_yu_historical		3k_main_hero_zhou_yu_unique								false	-1		
+3k_main_ancillary_armour_zhou_yus_armour_unique	romance	3k_main_hero_water_zhou_yu_romance		3k_main_hero_zhou_yu_unique								false	-1		
+3k_main_ancillary_armour_zhuge_liangs_armour_unique				3k_main_hero_zhuge_liang_unique								false	-1		
+3k_main_ancillary_mount_black_elite	historical	3k_main_set_hero_mounts_chinese_horse_black_unique						3k_main_ancillary_mount_black_elite_historical				false	-1		
+3k_main_ancillary_mount_black_elite	romance	3k_main_set_hero_mounts_chinese_horse_black_unique						3k_main_ancillary_mount_black_elite				false	-1		
+3k_main_ancillary_mount_black_horse	historical	3k_main_set_hero_mounts_chinese_horse_black_common						3k_main_ancillary_mount_black_horse_historical				false	-1		
+3k_main_ancillary_mount_black_horse	romance	3k_main_set_hero_mounts_chinese_horse_black_common						3k_main_ancillary_mount_black_horse				false	-1		
+3k_main_ancillary_mount_black_stallion	historical	3k_main_set_hero_mounts_chinese_horse_black_exceptional						3k_main_ancillary_mount_black_stallion_historical				false	-1		
+3k_main_ancillary_mount_black_stallion	romance	3k_main_set_hero_mounts_chinese_horse_black_exceptional						3k_main_ancillary_mount_black_stallion				false	-1		
+3k_main_ancillary_mount_black_thoroughbred	historical	3k_main_set_hero_mounts_chinese_horse_black_refined						3k_main_ancillary_mount_black_thoroughbred_historical				false	-1		
+3k_main_ancillary_mount_black_thoroughbred	romance	3k_main_set_hero_mounts_chinese_horse_black_refined						3k_main_ancillary_mount_black_thoroughbred				false	-1		
+3k_main_ancillary_mount_brown_elite	historical	3k_main_set_hero_mounts_chinese_horse_brown_unique						3k_main_ancillary_mount_brown_elite_historical				false	-1		
+3k_main_ancillary_mount_brown_elite	romance	3k_main_set_hero_mounts_chinese_horse_brown_unique						3k_main_ancillary_mount_brown_elite				false	-1		
+3k_main_ancillary_mount_brown_horse	historical	3k_main_set_hero_mounts_chinese_horse_brown_common						3k_main_ancillary_mount_brown_horse_historical				false	-1		
+3k_main_ancillary_mount_brown_horse	romance	3k_main_set_hero_mounts_chinese_horse_brown_common						3k_main_ancillary_mount_brown_horse				false	-1		
+3k_main_ancillary_mount_brown_stallion	historical	3k_main_set_hero_mounts_chinese_horse_brown_exceptional						3k_main_ancillary_mount_brown_stallion_historical				false	-1		
+3k_main_ancillary_mount_brown_stallion	romance	3k_main_set_hero_mounts_chinese_horse_brown_exceptional						3k_main_ancillary_mount_brown_stallion				false	-1		
+3k_main_ancillary_mount_brown_thoroughbred	historical	3k_main_set_hero_mounts_chinese_horse_brown_refined						3k_main_ancillary_mount_brown_thoroughbred_historical				false	-1		
+3k_main_ancillary_mount_brown_thoroughbred	romance	3k_main_set_hero_mounts_chinese_horse_brown_refined						3k_main_ancillary_mount_brown_thoroughbred				false	-1		
+3k_main_ancillary_mount_dilu	historical	3k_main_set_hero_mounts_chinese_horse_dilu_historical						3k_main_ancillary_mount_dilu_historical				false	-1		
+3k_main_ancillary_mount_dilu	romance	3k_main_set_hero_mounts_chinese_horse_dilu						3k_main_ancillary_mount_dilu				false	-1		
+3k_main_ancillary_mount_grey_elite	historical	3k_main_set_hero_mounts_chinese_horse_grey_unique						3k_main_ancillary_mount_grey_elite_historical				false	-1		
+3k_main_ancillary_mount_grey_elite	romance	3k_main_set_hero_mounts_chinese_horse_grey_unique						3k_main_ancillary_mount_grey_elite				false	-1		
+3k_main_ancillary_mount_grey_horse	historical	3k_main_set_hero_mounts_chinese_horse_grey_common						3k_main_ancillary_mount_grey_horse_historical				false	-1		
+3k_main_ancillary_mount_grey_horse	romance	3k_main_set_hero_mounts_chinese_horse_grey_common						3k_main_ancillary_mount_grey_horse				false	-1		
+3k_main_ancillary_mount_grey_stallion	historical	3k_main_set_hero_mounts_chinese_horse_grey_exceptional						3k_main_ancillary_mount_grey_stallion_historical				false	-1		
+3k_main_ancillary_mount_grey_stallion	romance	3k_main_set_hero_mounts_chinese_horse_grey_exceptional						3k_main_ancillary_mount_grey_stallion				false	-1		
+3k_main_ancillary_mount_grey_thoroughbred	historical	3k_main_set_hero_mounts_chinese_horse_grey_refined						3k_main_ancillary_mount_grey_thoroughbred_historical				false	-1		
+3k_main_ancillary_mount_grey_thoroughbred	romance	3k_main_set_hero_mounts_chinese_horse_grey_refined						3k_main_ancillary_mount_grey_thoroughbred				false	-1		
+3k_main_ancillary_mount_heavenly_fire	historical	3k_main_set_hero_mounts_chinese_horse_heavenly_fire						3k_main_ancillary_mount_heavenly_fire_historical				false	-1		
+3k_main_ancillary_mount_heavenly_fire	romance	3k_main_set_hero_mounts_chinese_horse_heavenly_fire						3k_main_ancillary_mount_heavenly_fire				false	-1		
+3k_main_ancillary_mount_red_elite	historical	3k_main_set_hero_mounts_chinese_horse_red_unique						3k_main_ancillary_mount_red_elite_historical				false	-1		
+3k_main_ancillary_mount_red_elite	romance	3k_main_set_hero_mounts_chinese_horse_red_unique						3k_main_ancillary_mount_red_elite				false	-1		
+3k_main_ancillary_mount_red_hare	historical	3k_main_set_hero_mounts_chinese_horse_red_hare_historical						3k_main_ancillary_mount_red_hare_historical				false	-1		
+3k_main_ancillary_mount_red_hare	romance	3k_main_set_hero_mounts_chinese_horse_red_hare						3k_main_ancillary_mount_red_hare				false	-1		
+3k_main_ancillary_mount_red_horse	historical	3k_main_set_hero_mounts_chinese_horse_red_common						3k_main_ancillary_mount_red_horse_historical				false	-1		
+3k_main_ancillary_mount_red_horse	romance	3k_main_set_hero_mounts_chinese_horse_red_common						3k_main_ancillary_mount_red_horse				false	-1		
+3k_main_ancillary_mount_red_stallion	historical	3k_main_set_hero_mounts_chinese_horse_red_exceptional						3k_main_ancillary_mount_red_stallion_historical				false	-1		
+3k_main_ancillary_mount_red_stallion	romance	3k_main_set_hero_mounts_chinese_horse_red_exceptional						3k_main_ancillary_mount_red_stallion				false	-1		
+3k_main_ancillary_mount_red_thoroughbred	historical	3k_main_set_hero_mounts_chinese_horse_red_refined						3k_main_ancillary_mount_red_thoroughbred_historical				false	-1		
+3k_main_ancillary_mount_red_thoroughbred	romance	3k_main_set_hero_mounts_chinese_horse_red_refined						3k_main_ancillary_mount_red_thoroughbred				false	-1		
+3k_main_ancillary_mount_shadow_runner	historical	3k_main_set_hero_mounts_chinese_horse_shadow_runner						3k_main_ancillary_mount_shadow_runner_historical				false	-1		
+3k_main_ancillary_mount_shadow_runner	romance	3k_main_set_hero_mounts_chinese_horse_shadow_runner						3k_main_ancillary_mount_shadow_runner				false	-1		
+3k_main_ancillary_mount_white_elite	historical	3k_main_set_hero_mounts_chinese_horse_white_unique						3k_main_ancillary_mount_white_elite_historical				false	-1		
+3k_main_ancillary_mount_white_elite	romance	3k_main_set_hero_mounts_chinese_horse_white_unique						3k_main_ancillary_mount_white_elite				false	-1		
+3k_main_ancillary_mount_white_horse	historical	3k_main_set_hero_mounts_chinese_horse_white_common						3k_main_ancillary_mount_white_horse_historical				false	-1		
+3k_main_ancillary_mount_white_horse	romance	3k_main_set_hero_mounts_chinese_horse_white_common						3k_main_ancillary_mount_white_horse				false	-1		
+3k_main_ancillary_mount_white_stallion	historical	3k_main_set_hero_mounts_chinese_horse_white_exceptional						3k_main_ancillary_mount_white_stallion_historical				false	-1		
+3k_main_ancillary_mount_white_stallion	romance	3k_main_set_hero_mounts_chinese_horse_white_exceptional						3k_main_ancillary_mount_white_stallion				false	-1		
+3k_main_ancillary_mount_white_thoroughbred	historical	3k_main_set_hero_mounts_chinese_horse_white_refined						3k_main_ancillary_mount_white_thoroughbred_historical				false	-1		
+3k_main_ancillary_mount_white_thoroughbred	romance	3k_main_set_hero_mounts_chinese_horse_white_refined						3k_main_ancillary_mount_white_thoroughbred				false	-1		
+3k_main_ancillary_mount_yellow_hoofed_thunder	historical	3k_main_set_hero_mounts_chinese_horse_yellow_hoofed_thunder						3k_main_ancillary_mount_yellow_hoofed_thunder_historical				false	-1		
+3k_main_ancillary_mount_yellow_hoofed_thunder	romance	3k_main_set_hero_mounts_chinese_horse_yellow_hoofed_thunder						3k_main_ancillary_mount_yellow_hoofed_thunder				false	-1		
+3k_main_ancillary_weapon_ancient_silver_sword	historical	3k_main_set_hero_weapons_chinese_1h_sword_ancient_silver_sword_unique	3k_main_set_hero_weapons_chinese_1h_sword_ancient_silver_sword_unique		3k_main_general_1h095_ancient_silver_sword_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ancient_silver_sword	romance	3k_main_set_hero_weapons_chinese_1h_sword_ancient_silver_sword_unique	3k_main_set_hero_weapons_chinese_1h_sword_ancient_silver_sword_unique		3k_main_hero_1h095_ancient_silver_sword_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_axes_of_the_bandit_queen_faction	historical	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique		3k_main_general_dw095_red_sisters_unique				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_axes_of_the_bandit_queen_faction	romance	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique		3k_main_hero_dw095_red_sisters_unique				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_axes_of_the_bandit_queen	historical	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique		3k_main_general_dw095_red_sisters_unique				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_axes_of_the_bandit_queen	romance	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique		3k_main_hero_dw095_red_sisters_unique				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_blade_of_xiang_yu_faction	historical	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique		3k_main_general_1h095_blade_of_xiang_yu_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_blade_of_xiang_yu_faction	romance	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique		3k_main_hero_1h095_blade_of_xiang_yu_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_blade_of_xiang_yu	historical	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique		3k_main_general_1h095_blade_of_xiang_yu_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_blade_of_xiang_yu	romance	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique		3k_main_hero_1h095_blade_of_xiang_yu_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_bow_huang_zhong_faction	romance	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique				3k_main_hero_bow_huang_zhong_unique					false	-1		
+3k_main_ancillary_weapon_bow_huang_zhong	romance	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique				3k_main_hero_bow_huang_zhong_unique					false	-1		
+3k_main_ancillary_weapon_bow_lady_sun_faction	romance	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique				3k_main_hero_bow_taishi_ci_unique					false	-1		
+3k_main_ancillary_weapon_bow_lady_sun	romance	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique				3k_main_hero_bow_taishi_ci_unique					false	-1		
+3k_main_ancillary_weapon_bow_taishi_ci_faction	romance	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique				3k_main_hero_bow_taishi_ci_unique					false	-1		
+3k_main_ancillary_weapon_bow_taishi_ci	romance	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique				3k_main_hero_bow_taishi_ci_unique					false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_exceptional	historical	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional		3k_main_general_1h095_sword_single_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional		3k_main_hero_1h095_sword_single_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_refined	historical	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_refined		3k_main_general_1h095_sword_single_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_refined	romance	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_refined		3k_main_hero_1h095_sword_single_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_unique	historical	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_unique		3k_main_general_1h095_sword_single_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ceremonial_sword_unique	romance	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_unique		3k_main_hero_1h095_sword_single_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_cleaver_of_mountains_unique	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique		3k_main_general_2h175_cleaver_of_mountains_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_cleaver_of_mountains_unique	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique		3k_main_hero_2h175_cleaver_of_mountains_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_composite_bow_common	romance	3k_main_set_hero_weapons_chinese_bow_composite_common	3k_main_set_hero_weapons_chinese_bow_composite_common				3k_main_hero_bow_composite_common					false	-1		
+3k_main_ancillary_weapon_composite_bow_exceptional	romance	3k_main_set_hero_weapons_chinese_bow_composite_exceptional	3k_main_set_hero_weapons_chinese_bow_composite_exceptional				3k_main_hero_bow_composite_exceptional					false	-1		
+3k_main_ancillary_weapon_composite_bow_refined	romance	3k_main_set_hero_weapons_chinese_bow_composite_refined	3k_main_set_hero_weapons_chinese_bow_composite_refined				3k_main_hero_bow_composite_refined					false	-1		
+3k_main_ancillary_weapon_composite_bow_unique	romance	3k_main_set_hero_weapons_chinese_bow_composite_unique	3k_main_set_hero_weapons_chinese_bow_composite_unique				3k_main_hero_bow_composite_unique					false	-1		
+3k_main_ancillary_weapon_crossbow_common	romance	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique				3k_dlc04_hero_crossbow_prince_liu_chong_unique		cavalry_1h095crsbow_hero		cavalry_1h095crsbow_hero	false	-1		
+3k_main_ancillary_weapon_crossbow_exceptional	romance	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique				3k_dlc04_hero_crossbow_prince_liu_chong_unique		cavalry_1h095crsbow_hero		cavalry_1h095crsbow_hero	false	-1		
+3k_main_ancillary_weapon_crossbow_refined	romance	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique	3k_dlc04_set_hero_weapons_chinese_crossbow_prince_liu_chong_unique				3k_dlc04_hero_crossbow_prince_liu_chong_unique		cavalry_1h095crsbow_hero		cavalry_1h095crsbow_hero	false	-1		
+3k_main_ancillary_weapon_double_edged_sword_common	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common		3k_main_general_1h095_sword_double_edge_common	3k_main_unit_infantry_oval			cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_common	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common		3k_main_hero_1h095_sword_double_edge_common	3k_main_unit_infantry_oval			cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_exceptional	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional		3k_main_general_1h095_sword_double_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional		3k_main_hero_1h095_sword_double_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_refined	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined		3k_main_general_1h095_sword_double_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_refined	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined		3k_main_hero_1h095_sword_double_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_unique	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique		3k_main_general_1h095_sword_double_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_double_edged_sword_unique	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique		3k_main_hero_1h095_sword_double_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_dual_axes_exceptional	historical	3k_main_set_hero_weapons_chinese_dw_axe_exceptional	3k_main_set_hero_weapons_chinese_dw_axe_exceptional		3k_main_general_dw095_axe_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_dual_axes_exceptional	romance	3k_main_set_hero_weapons_chinese_dw_axe_exceptional	3k_main_set_hero_weapons_chinese_dw_axe_exceptional		3k_main_hero_dw095_axe_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_dual_short_ji_exceptional	historical	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional		3k_main_general_dw095_short_ji_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_dual_short_ji_exceptional	romance	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional		3k_main_hero_dw095_short_ji_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_common	historical	3k_main_set_hero_weapons_chinese_dw_sword_common	3k_main_set_hero_weapons_chinese_dw_sword_common		3k_main_general_dw095_sword_double_edge_common				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_common	romance	3k_main_set_hero_weapons_chinese_dw_sword_common	3k_main_set_hero_weapons_chinese_dw_sword_common		3k_main_hero_dw095_sword_double_edge_common				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_exceptional	historical	3k_main_set_hero_weapons_chinese_dw_sword_exceptional	3k_main_set_hero_weapons_chinese_dw_sword_exceptional		3k_main_general_dw095_sword_double_edge_exceptional				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_exceptional	romance	3k_main_set_hero_weapons_chinese_dw_sword_exceptional	3k_main_set_hero_weapons_chinese_dw_sword_exceptional		3k_main_hero_dw095_sword_double_edge_exceptional				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_refined	historical	3k_main_set_hero_weapons_chinese_dw_sword_refined	3k_main_set_hero_weapons_chinese_dw_sword_refined		3k_main_general_dw095_sword_double_edge_refined				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_refined	romance	3k_main_set_hero_weapons_chinese_dw_sword_refined	3k_main_set_hero_weapons_chinese_dw_sword_refined		3k_main_hero_dw095_sword_double_edge_refined				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_unique	historical	3k_main_set_hero_weapons_chinese_dw_sword_unique	3k_main_set_hero_weapons_chinese_dw_sword_unique		3k_main_general_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_dual_swords_unique	romance	3k_main_set_hero_weapons_chinese_dw_sword_unique	3k_main_set_hero_weapons_chinese_dw_sword_unique		3k_main_hero_dw095_sword_double_edge_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_ganjiang	historical	3k_main_set_hero_weapons_chinese_1h_sword_ganjiang_unique	3k_main_set_hero_weapons_chinese_1h_sword_ganjiang_unique		3k_main_general_1h095_ganjiang_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_ganjiang	romance	3k_main_set_hero_weapons_chinese_1h_sword_ganjiang_unique	3k_main_set_hero_weapons_chinese_1h_sword_ganjiang_unique		3k_main_hero_1h095_ganjiang_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_giant_mace_unique	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique		3k_main_general_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_giant_mace_unique	romance	3k_main_set_hero_weapons_chinese_2h_mace_giantsbane_unique	3k_main_set_hero_weapons_chinese_2h_mace_giantsbane_unique		3k_main_hero_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_green_dragon_crescent_blade_faction	historical	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional		3k_main_general_2h175_green_dragon_sabre_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_green_dragon_crescent_blade_faction	romance	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique		3k_main_hero_2h175_green_dragon_sabre_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_green_dragon_crescent_blade	historical	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional		3k_main_general_2h175_green_dragon_sabre_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_green_dragon_crescent_blade	romance	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique		3k_main_hero_2h175_green_dragon_sabre_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_common	historical	3k_main_set_hero_weapons_chinese_2h_halberd_common	3k_main_set_hero_weapons_chinese_2h_halberd_common		3k_main_general_2h250_halberd_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_common	romance	3k_main_set_hero_weapons_chinese_2h_halberd_common	3k_main_set_hero_weapons_chinese_2h_halberd_common		3k_main_hero_2h250_halberd_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_exceptional	historical	3k_main_set_hero_weapons_chinese_2h_halberd_exceptional	3k_main_set_hero_weapons_chinese_2h_halberd_exceptional		3k_main_general_2h250_halberd_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_exceptional	romance	3k_main_set_hero_weapons_chinese_2h_halberd_exceptional	3k_main_set_hero_weapons_chinese_2h_halberd_exceptional		3k_main_hero_2h250_halberd_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_refined	historical	3k_main_set_hero_weapons_chinese_2h_halberd_refined	3k_main_set_hero_weapons_chinese_2h_halberd_refined		3k_main_general_2h250_halberd_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_refined	romance	3k_main_set_hero_weapons_chinese_2h_halberd_refined	3k_main_set_hero_weapons_chinese_2h_halberd_refined		3k_main_hero_2h250_halberd_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_unique	historical	3k_main_set_hero_weapons_chinese_2h_halberd_unique	3k_main_set_hero_weapons_chinese_2h_halberd_unique		3k_main_general_2h250_halberd_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_halberd_unique	romance	3k_main_set_hero_weapons_chinese_2h_halberd_unique	3k_main_set_hero_weapons_chinese_2h_halberd_unique		3k_main_hero_2h250_halberd_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sickle_sabre_common	historical	3k_main_set_hero_weapons_chinese_2h_glaive_common	3k_main_set_hero_weapons_chinese_2h_glaive_common		3k_main_general_2h175_glaive_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sickle_sabre_common	romance	3k_main_set_hero_weapons_chinese_2h_glaive_common	3k_main_set_hero_weapons_chinese_2h_glaive_common		3k_main_hero_2h175_glaive_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sickle_sabre_exceptional	historical	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional		3k_main_general_2h175_glaive_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sickle_sabre_exceptional	romance	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional	3k_main_set_hero_weapons_chinese_2h_glaive_exceptional		3k_main_hero_2h175_glaive_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sicle_sabre_refined	historical	3k_main_set_hero_weapons_chinese_2h_glaive_refined	3k_main_set_hero_weapons_chinese_2h_glaive_refined		3k_main_general_2h175_glaive_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_hook_sicle_sabre_refined	romance	3k_main_set_hero_weapons_chinese_2h_glaive_refined	3k_main_set_hero_weapons_chinese_2h_glaive_refined		3k_main_hero_2h175_glaive_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_ma_su_faction	historical	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique		3k_main_general_2h175_ma_su_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_ma_su_faction	romance	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique		3k_main_hero_2h175_ma_su_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_ma_su	historical	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique		3k_main_general_2h175_ma_su_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_ma_su	romance	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique		3k_main_hero_2h175_ma_su_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_moye	historical	3k_main_set_hero_weapons_chinese_1h_sword_moye_unique	3k_main_set_hero_weapons_chinese_1h_sword_moye_unique		3k_main_general_1h095_moye_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_moye	romance	3k_main_set_hero_weapons_chinese_1h_sword_moye_unique	3k_main_set_hero_weapons_chinese_1h_sword_moye_unique		3k_main_hero_1h095_moye_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_common	historical	3k_main_set_hero_weapons_chinese_1h_axe_common	3k_main_set_hero_weapons_chinese_1h_axe_common		3k_main_general_1h095_axe_1h_common				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_common	romance	3k_main_set_hero_weapons_chinese_1h_axe_common	3k_main_set_hero_weapons_chinese_1h_axe_common		3k_main_hero_1h095_axe_1h_common				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_exceptional	historical	3k_main_set_hero_weapons_chinese_1h_axe_exceptional	3k_main_set_hero_weapons_chinese_1h_axe_exceptional		3k_main_general_1h095_axe_1h_exceptional				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_axe_exceptional	3k_main_set_hero_weapons_chinese_1h_axe_exceptional		3k_main_hero_1h095_axe_1h_exceptional				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_refined	historical	3k_main_set_hero_weapons_chinese_1h_axe_refined	3k_main_set_hero_weapons_chinese_1h_axe_refined		3k_main_general_1h095_axe_1h_refined				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_one_handed_axe_refined	romance	3k_main_set_hero_weapons_chinese_1h_axe_refined	3k_main_set_hero_weapons_chinese_1h_axe_refined		3k_main_hero_1h095_axe_1h_refined				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_serpent_spear_faction	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_general_2h175_serpent_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_serpent_spear_faction	romance	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique		3k_main_hero_2h175_serpent_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_serpent_spear	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_general_2h175_serpent_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_serpent_spear	romance	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique		3k_main_hero_2h175_serpent_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_short_ji_exceptional	historical	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional		3k_main_general_1h095_short_ji_exceptional				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_short_ji_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional		3k_main_hero_1h095_short_ji_exceptional				cavalry_1h095axe_hero			false	-1		
+3k_main_ancillary_weapon_shuang_gu_jian_faction	historical	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique		3k_main_general_dw095_shuang_gu_jian_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_shuang_gu_jian_faction	romance	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique		3k_main_hero_dw095_shuang_gu_jian_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_shuang_gu_jian	historical	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique		3k_main_general_dw095_shuang_gu_jian_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_shuang_gu_jian	romance	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique		3k_main_hero_dw095_shuang_gu_jian_unique				cavalry_dw095_hero			false	-1		
+3k_main_ancillary_weapon_single_edged_sword_common	historical	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_common		3k_main_general_1h095_sword_single_edge_common				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_single_edged_sword_common	romance	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_common		3k_main_hero_1h095_sword_single_edge_common				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_common	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common		3k_main_general_1h095_sword_double_edge_common				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_common	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_common		3k_main_hero_1h095_sword_double_edge_common				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_exceptional	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional		3k_main_general_1h095_sword_double_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_exceptional		3k_main_hero_1h095_sword_double_edge_exceptional				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_refined	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined		3k_main_general_1h095_sword_double_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_refined	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_refined		3k_main_hero_1h095_sword_double_edge_refined				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_unique	historical	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique		3k_main_general_1h095_sword_double_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_sword_and_shield_unique	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique		3k_main_hero_1h095_sword_double_edge_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_the_blue_blade	historical	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique		3k_main_general_1h095_blue_blade_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_the_blue_blade	romance	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique		3k_main_hero_1h095_blue_blade_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_trident_halberd_faction	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_general_2h175_sky_piercer_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_trident_halberd_faction	romance	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique		3k_main_hero_2h175_sky_piercer_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_trident_halberd	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_general_2h175_sky_piercer_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_trident_halberd	romance	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique		3k_main_hero_2h175_sky_piercer_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_trust_of_god_faction	historical	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique		3k_main_general_1h095_trust_of_god_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_trust_of_god_faction	romance	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique		3k_main_hero_1h095_trust_of_god_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_trust_of_god	historical	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique		3k_main_general_1h095_trust_of_god_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_trust_of_god	romance	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique		3k_main_hero_1h095_trust_of_god_unique				cavalry_1h095_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_common	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_common	3k_main_set_hero_weapons_chinese_2h_battleaxe_common		3k_main_general_2h175_axe_common				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_common	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_common	3k_main_set_hero_weapons_chinese_2h_battleaxe_common		3k_main_hero_2h175_axe_common				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_exceptional	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_exceptional	3k_main_set_hero_weapons_chinese_2h_battleaxe_exceptional		3k_main_general_2h175_axe_exceptional				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_exceptional	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_exceptional	3k_main_set_hero_weapons_chinese_2h_battleaxe_exceptional		3k_main_hero_2h175_axe_exceptional				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_refined	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_refined	3k_main_set_hero_weapons_chinese_2h_battleaxe_refined		3k_main_general_2h175_axe_refined				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_refined	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_refined	3k_main_set_hero_weapons_chinese_2h_battleaxe_refined		3k_main_hero_2h175_axe_refined				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_unique	historical	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique		3k_main_general_2h175_axe_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_axe_unique	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_unique		3k_main_hero_2h175_axe_unique				cavalry_2h175axe_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_common	historical	3k_main_set_hero_weapons_chinese_2h_spear_common	3k_main_set_hero_weapons_chinese_2h_spear_common		3k_main_general_2h175_spear_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_common	romance	3k_main_set_hero_weapons_chinese_2h_spear_common	3k_main_set_hero_weapons_chinese_2h_spear_common		3k_main_hero_2h175_spear_common				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_exceptional	historical	3k_main_set_hero_weapons_chinese_2h_spear_exceptional	3k_main_set_hero_weapons_chinese_2h_spear_exceptional		3k_main_general_2h175_spear_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_exceptional	romance	3k_main_set_hero_weapons_chinese_2h_spear_exceptional	3k_main_set_hero_weapons_chinese_2h_spear_exceptional		3k_main_hero_2h175_spear_exceptional				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_refined	historical	3k_main_set_hero_weapons_chinese_2h_spear_refined	3k_main_set_hero_weapons_chinese_2h_spear_refined		3k_main_general_2h175_spear_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_refined	romance	3k_main_set_hero_weapons_chinese_2h_spear_refined	3k_main_set_hero_weapons_chinese_2h_spear_refined		3k_main_hero_2h175_spear_refined				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_unique	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_general_2h175_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_two_handed_spear_unique	romance	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_main_hero_2h175_spear_unique				cavalry_2h175_hero			false	-1		
+3k_main_ancillary_weapon_yue_jin_bow_unique	romance	3k_main_set_hero_weapons_chinese_bow_composite_unique	3k_main_set_hero_weapons_chinese_bow_composite_unique				3k_main_hero_bow_composite_unique					false	1		
+3k_main_ancilliary_armour_cai_mao_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_cao_ang_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	1		
+3k_main_ancilliary_armour_cao_biao_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_cao_de_armour_unique				3k_dlc04_hero_he_jin_unique								false	1		
+3k_main_ancilliary_armour_cao_jie_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_cao_rui_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_cao_shuang_armour_unique				3k_dlc04_hero_prince_liu_chong_unique								false	1		
+3k_main_ancilliary_armour_cao_song_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_cao_xi_armour_unique				3k_dlc04_hero_he_jin_unique								false	1		
+3k_main_ancilliary_armour_cao_zhang_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	1		
+3k_main_ancilliary_armour_cao_zhi_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_deng_sheng_armour_unique				3k_main_hero_zhang_fei_unique								false	1		
+3k_main_ancilliary_armour_fan_liyan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_gao_gan_armour_unique				3k_dlc05_hero_cheng_pu_unique								false	-1		
+3k_main_ancilliary_armour_geng_wu_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_gongsun_du_armour_unique				3k_dlc05_hero_li_jue_unique								false	1		
+3k_main_ancilliary_armour_gongsun_fan_armour_unique				3k_dlc05_hero_yan_baihu_unique								false	1		
+3k_main_ancilliary_armour_gongsun_gong_armour_unique				3k_dlc04_hero_lu_zhi_unique								false	1		
+3k_main_ancilliary_armour_gongsun_kang_armour_unique				3k_dlc04_hero_he_jin_unique								false	1		
+3k_main_ancilliary_armour_gongsun_xu_armour_unique				3k_main_hero_gongsun_zan_unique								false	1		
+3k_main_ancilliary_armour_gongsun_yuan_armour_unique				3k_main_hero_gongsun_zan_unique								false	1		
+3k_main_ancilliary_armour_gongsun_yue_armour_unique				3k_dlc05_hero_li_jue_unique								false	1		
+3k_main_ancilliary_armour_gu_ruilan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_guan_chun_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_guan_jing_armour_unique				3k_dlc04_hero_lu_zhi_unique								false	1		
+3k_main_ancilliary_armour_gujin_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_guo_yuan_armour_unique				3k_dlc05_hero_zhou_tai_unique								false	1		
+3k_main_ancilliary_armour_gurudun_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_han_fu_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	1		
+3k_main_ancilliary_armour_han_hao_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	1		
+3k_main_ancilliary_armour_han_tong_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_huchuquan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_jia_long_armour_unique				3k_dlc04_hero_zhang_bao_unique								false	1		
+3k_main_ancilliary_armour_ju_shou_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_kong_zhou_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_lady_zhang_shangxiu_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_lady_zhang_xiangyang_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_leipan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_lian_zhi_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_liang_mao_armour_unique				3k_dlc04_hero_lu_zhi_unique								false	1		
+3k_main_ancilliary_armour_liu_bao_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_liu_he_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_liu_yu_armour_unique				3k_dlc05_hero_da_qiao_unique								false	1		
+3k_main_ancilliary_armour_lu_su_armour_unique	romance			3k_dlc05_hero_chen_gong_unique								false	-1		
+3k_main_ancilliary_armour_nie_tingping_armour_unique				3k_cp01_hero_pang_tong_unique								false	1		
+3k_main_ancilliary_armour_qiujiliu_armour_unique				3k_dlc05_hero_li_jue_unique								false	1		
+3k_main_ancilliary_armour_qubei_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_sheng_xian_armour_unique				3k_cp01_hero_jia_xiu_unique								false	1		
+3k_main_ancilliary_armour_song_jian_armour_unique				3k_dlc05_hero_li_jue_unique								false	1		
+3k_main_ancilliary_armour_sui_gu_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_supuyan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_tadun_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_tian_chou_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_tian_kai_armour_unique				3k_main_hero_gongsun_zan_unique								false	1		
+3k_main_ancilliary_armour_wang_baolan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_wang_fangyue_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_wang_kuang_armour_unique				3k_dlc07_ancillary_armour_yu_jin_armour_unique								false	-1		
+3k_main_ancilliary_armour_wang_lanlan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_wangdong_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_wei_you_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_wuyan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_xia_zhao_armour_unique				3k_dlc05_hero_cheng_pu_unique								false	1		
+3k_main_ancilliary_armour_xianyu_fu_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_xianyu_yin_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_xin_ping_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_yan_gang_armour_unique				3k_main_hero_gongsun_zan_unique								false	1		
+3k_main_ancilliary_armour_yan_rou_armour_unique				3k_dlc05_hero_cheng_pu_unique								false	1		
+3k_main_ancilliary_armour_yang_chou_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_yufuluo_armour_unique				3k_dlc07_ancillary_armour_yan_liang_armour_unique								false	1		
+3k_main_ancilliary_armour_ze_rong_armour_unique				3k_main_hero_zhang_fei_unique								false	-1		
+3k_main_ancilliary_armour_zhang_chao_armour_unique				3k_dlc05_hero_white_tiger_yan_unique								false	1		
+3k_main_ancilliary_armour_zhang_lu_armour_unique				3k_dlc05_hero_wang_lang_unqiue								false	1		
+3k_main_ancilliary_armour_zhang_yang_armour_unique				3k_dlc05_hero_li_jue_unique								false	-1		
+3k_main_ancilliary_armour_zhang_yanyan_armour_unique				3k_cp01_hero_guo_jia_unique								false	1		
+3k_main_ancilliary_armour_zuozhi_zhulan_armour_unique				3k_dlc05_hero_cheng_pu_unique								false	1		
+3k_main_ceo_career_historical_xiahou_dun_blinded		3k_main_hero_wood_xiahou_dun_eyepatch	3k_main_hero_wood_xiahou_dun_eyepatch									false	-1		
+3k_mtu_ancillary_weapon_invincible	historical	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_mtu_general_2h175_comet_spear_unique				cavalry_2h175_hero			false	-1		
+3k_mtu_ancillary_weapon_invincible	romance	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		3k_mtu_hero_2h175_comet_spear_unique				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_armour_gong_dus_armour_unique				3k_ytr_hero_gong_du_unique								false	-1		
+3k_ytr_ancillary_armour_he_mans_armour_unique				3k_ytr_hero_he_man_unique								false	-1		
+3k_ytr_ancillary_armour_he_yis_armour_unique				3k_ytr_hero_he_yi_unique								false	-1		
+3k_ytr_ancillary_armour_healer_yellow_turban_common		3k_ytr_set_hero_armours_chinese_light_healer_common_male	3k_ytr_set_hero_armours_chinese_light_healer_common_female	3k_ytr_hero_healer_common								false	-1		
+3k_ytr_ancillary_armour_healer_yellow_turban_exceptional		3k_ytr_set_hero_armours_chinese_light_healer_exceptional_male	3k_ytr_set_hero_armours_chinese_light_healer_exceptional_female	3k_ytr_hero_healer_exceptional								false	-1		
+3k_ytr_ancillary_armour_healer_yellow_turban_refined		3k_ytr_set_hero_armours_chinese_light_healer_refined_male	3k_ytr_set_hero_armours_chinese_light_healer_refined_female	3k_ytr_hero_healer_refined								false	-1		
+3k_ytr_ancillary_armour_healer_yellow_turban_unique		3k_ytr_set_hero_armours_chinese_light_healer_unique_male	3k_ytr_set_hero_armours_chinese_light_healer_unique_female	3k_ytr_hero_healer_unique								false	-1		
+3k_ytr_ancillary_armour_huang_shaos_armour_unique				3k_ytr_hero_huang_shao_unique								false	-1		
+3k_ytr_ancillary_armour_pei_yuanshaos_armour_unique				3k_ytr_hero_pei_yuanshao_unique								false	-1		
+3k_ytr_ancillary_armour_scholar_medium_yellow_turban_common		3k_ytr_set_hero_armours_chinese_medium_scholar_common_male	3k_ytr_set_hero_armours_chinese_medium_scholar_common_female	3k_ytr_hero_scholar_common								false	-1		
+3k_ytr_ancillary_armour_scholar_medium_yellow_turban_exceptional		3k_ytr_set_hero_armours_chinese_medium_scholar_exceptional_male	3k_ytr_set_hero_armours_chinese_medium_scholar_exceptional_female	3k_ytr_hero_scholar_exceptional								false	-1		
+3k_ytr_ancillary_armour_scholar_medium_yellow_turban_refined		3k_ytr_set_hero_armours_chinese_medium_scholar_refined_male	3k_ytr_set_hero_armours_chinese_medium_scholar_refined_female	3k_ytr_hero_scholar_refined								false	-1		
+3k_ytr_ancillary_armour_scholar_medium_yellow_turban_unique		3k_ytr_set_hero_armours_chinese_medium_scholar_unique_male	3k_ytr_set_hero_armours_chinese_medium_scholar_unique_female	3k_ytr_hero_scholar_unique								false	-1		
+3k_ytr_ancillary_armour_veteran_medium_yellow_turban_common		3k_ytr_set_hero_armours_chinese_heavy_veteran_common_male		3k_ytr_hero_veteran_common								false	-1		
+3k_ytr_ancillary_armour_veteran_medium_yellow_turban_exceptional		3k_ytr_set_hero_armours_chinese_heavy_veteran_exceptional_male		3k_ytr_hero_veteran_exceptional								false	-1		
+3k_ytr_ancillary_armour_veteran_medium_yellow_turban_refined		3k_ytr_set_hero_armours_chinese_heavy_veteran_refined_male		3k_ytr_hero_veteran_refined								false	-1		
+3k_ytr_ancillary_armour_veteran_medium_yellow_turban_unique		3k_ytr_set_hero_armours_chinese_heavy_veteran_unique_male		3k_ytr_hero_veteran_unique								false	-1		
+3k_ytr_ancillary_armour_zhang_kais_armour_unique				3k_ytr_hero_zhang_kai_unique								false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_common	historical	3k_ytr_set_hero_weapons_chinese_2h_ballmace_common	3k_ytr_set_hero_weapons_chinese_2h_ballmace_common		3k_ytr_general_2h175_giant_mace_common				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_common	romance	3k_ytr_set_hero_weapons_chinese_2h_ballmace_common	3k_ytr_set_hero_weapons_chinese_2h_ballmace_common		3k_ytr_hero_2h175_giant_mace_common				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_exceptional	historical	3k_ytr_set_hero_weapons_chinese_2h_ballmace_exceptional	3k_ytr_set_hero_weapons_chinese_2h_ballmace_exceptional		3k_ytr_general_2h175_giant_mace_exceptional				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_exceptional	romance	3k_ytr_set_hero_weapons_chinese_2h_ballmace_exceptional	3k_ytr_set_hero_weapons_chinese_2h_ballmace_exceptional		3k_ytr_hero_2h175_giant_mace_exceptional				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_refined	historical	3k_ytr_set_hero_weapons_chinese_2h_ballmace_refined	3k_ytr_set_hero_weapons_chinese_2h_ballmace_refined		3k_ytr_general_2h175_giant_mace_refined				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_refined	romance	3k_ytr_set_hero_weapons_chinese_2h_ballmace_refined	3k_ytr_set_hero_weapons_chinese_2h_ballmace_refined		3k_ytr_hero_2h175_giant_mace_refined				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_unique	historical	3k_ytr_set_hero_weapons_chinese_2h_ballmace_unique	3k_ytr_set_hero_weapons_chinese_2h_ballmace_unique		3k_main_general_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_2h_ball_mace_unique	romance	3k_ytr_set_hero_weapons_chinese_2h_ballmace_unique	3k_ytr_set_hero_weapons_chinese_2h_ballmace_unique		3k_main_hero_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_common	historical	3k_ytr_set_hero_weapons_chinese_dw_mace_common	3k_ytr_set_hero_weapons_chinese_dw_mace_common		3k_ytr_general_dw095_mace_common				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_common	romance	3k_ytr_set_hero_weapons_chinese_dw_mace_common	3k_ytr_set_hero_weapons_chinese_dw_mace_common		3k_ytr_hero_dw095_mace_common				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_exceptional	historical	3k_ytr_set_hero_weapons_chinese_dw_mace_exceptional	3k_ytr_set_hero_weapons_chinese_dw_mace_exceptional		3k_ytr_general_dw095_mace_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_exceptional	romance	3k_ytr_set_hero_weapons_chinese_dw_mace_exceptional	3k_ytr_set_hero_weapons_chinese_dw_mace_exceptional		3k_ytr_hero_dw095_mace_exceptional				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_refined	historical	3k_ytr_set_hero_weapons_chinese_dw_mace_refined	3k_ytr_set_hero_weapons_chinese_dw_mace_refined		3k_ytr_general_dw095_mace_refined				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_refined	romance	3k_ytr_set_hero_weapons_chinese_dw_mace_refined	3k_ytr_set_hero_weapons_chinese_dw_mace_refined		3k_ytr_hero_dw095_mace_refined				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_unique	historical	3k_ytr_set_hero_weapons_chinese_dw_mace_unique	3k_ytr_set_hero_weapons_chinese_dw_mace_unique		3k_ytr_general_dw095_mace_unique				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_dual_maces_unique	romance	3k_ytr_set_hero_weapons_chinese_dw_mace_unique	3k_ytr_set_hero_weapons_chinese_dw_mace_unique		3k_ytr_hero_dw095_mace_unique				cavalry_dw095axe_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_common	historical	3k_ytr_set_hero_weapons_chinese_2h_staff_common	3k_ytr_set_hero_weapons_chinese_2h_staff_common		3k_ytr_general_2h175_staff_common				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_common	romance	3k_ytr_set_hero_weapons_chinese_2h_staff_common	3k_ytr_set_hero_weapons_chinese_2h_staff_common		3k_ytr_hero_2h175_staff_common				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_exceptional	historical	3k_ytr_set_hero_weapons_chinese_2h_staff_exceptional	3k_ytr_set_hero_weapons_chinese_2h_staff_exceptional		3k_ytr_general_2h175_staff_exceptional				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_exceptional	romance	3k_ytr_set_hero_weapons_chinese_2h_staff_exceptional	3k_ytr_set_hero_weapons_chinese_2h_staff_exceptional		3k_ytr_hero_2h175_staff_exceptional				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_refined	historical	3k_ytr_set_hero_weapons_chinese_2h_staff_refined	3k_ytr_set_hero_weapons_chinese_2h_staff_refined		3k_ytr_general_2h175_staff_refined				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_refined	romance	3k_ytr_set_hero_weapons_chinese_2h_staff_refined	3k_ytr_set_hero_weapons_chinese_2h_staff_refined		3k_ytr_hero_2h175_staff_refined				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_unique	historical	3k_ytr_set_hero_weapons_chinese_2h_staff_unique	3k_ytr_set_hero_weapons_chinese_2h_staff_unique		3k_ytr_general_2h175_staff_unique				cavalry_2h175_hero			false	-1		
+3k_ytr_ancillary_weapon_staff_unique	romance	3k_ytr_set_hero_weapons_chinese_2h_staff_unique	3k_ytr_set_hero_weapons_chinese_2h_staff_unique		3k_ytr_hero_2h175_staff_unique				cavalry_2h175_hero			false	-1		
+ep_ancillary_armour_heavy_armour_fire_extraordinary		ep_set_hero_armours_heavy_iron_exceptional_fire_male		3k_main_hero_heavy_iron_exceptional								false	-1		
+ep_ancillary_armour_heavy_armour_fire_unique		ep_set_hero_armours_heavy_iron_unique_fire_male		3k_main_hero_heavy_iron_unique								false	-1		
+ep_ancillary_armour_heavy_armour_wood_extraordinary		ep_set_hero_armours_heavy_iron_exceptional_wood_male		3k_main_hero_heavy_iron_exceptional								false	-1		
+ep_ancillary_armour_heavy_armour_wood_unique		ep_set_hero_armours_heavy_iron_unique_wood_male		3k_main_hero_heavy_iron_unique								false	-1		
+ep_ancillary_armour_light_armour_earth_extraordinary		ep_set_hero_armours_light_leather_partial_exceptional_earth_male	ep_set_hero_armours_light_leather_partial_exceptional_earth_female	3k_main_hero_light_leather_partial_exceptional								false	-1		
+ep_ancillary_armour_light_armour_earth_unique		ep_set_hero_armours_light_leather_partial_unique_earth_male	ep_set_hero_armours_light_leather_partial_unique_earth_female	3k_main_hero_light_leather_partial_unique								false	-1		
+ep_ancillary_armour_light_armour_metal_extraordinary		ep_set_hero_armours_light_leather_partial_exceptional_metal_male	ep_set_hero_armours_light_leather_partial_exceptional_metal_female	3k_main_hero_light_leather_partial_exceptional								false	-1		
+ep_ancillary_armour_light_armour_metal_unique		ep_set_hero_armours_light_leather_partial_unique_metal_male	ep_set_hero_armours_light_leather_partial_unique_metal_female	3k_main_hero_light_leather_partial_unique								false	-1		
+ep_ancillary_armour_medium_armour_earth_extraordinary		ep_set_hero_armours_medium_leather_exceptional_earth_male	ep_set_hero_armours_medium_leather_exceptional_earth_female	3k_main_hero_medium_leather_exceptional								false	-1		
+ep_ancillary_armour_medium_armour_earth_unique		ep_set_hero_armours_medium_leather_unique_earth_male	ep_set_hero_armours_medium_leather_unique_earth_female	3k_main_hero_medium_leather_unique								false	-1		
+ep_ancillary_armour_medium_armour_fire_extraordinary		ep_set_hero_armours_medium_iron_partial_exceptional_fire_male		3k_main_hero_medium_iron_partial_exceptional								false	-1		
+ep_ancillary_armour_medium_armour_fire_unique		ep_set_hero_armours_medium_iron_partial_unique_fire_male		3k_main_hero_medium_iron_partial_unique								false	-1		
+ep_ancillary_armour_medium_armour_metal_extraordinary		ep_set_hero_armours_medium_leather_exceptional_metal_male	ep_set_hero_armours_medium_leather_exceptional_metal_female	3k_main_hero_medium_leather_exceptional								false	-1		
+ep_ancillary_armour_medium_armour_metal_unique		ep_set_hero_armours_medium_leather_unique_metal_male	ep_set_hero_armours_medium_leather_unique_metal_female	3k_main_hero_medium_leather_unique								false	-1		
+ep_ancillary_armour_medium_armour_wood_extraordinary		ep_set_hero_armours_medium_iron_partial_exceptional_wood_male		3k_main_hero_medium_iron_partial_exceptional								false	-1		
+ep_ancillary_armour_medium_armour_wood_unique		ep_set_hero_armours_medium_iron_partial_unique_wood_male		3k_main_hero_medium_iron_partial_unique								false	-1		
+ep_ancillary_armour_strategist_light_armour_water_extraordinary		ep_set_hero_armours_light_tunic_exceptional_water_male	ep_set_hero_armours_light_tunic_exceptional_water_female	3k_main_hero_light_tunic_exceptional								false	-1		
+ep_ancillary_armour_strategist_light_armour_water_unique		ep_set_hero_armours_light_tunic_unique_water_male	ep_set_hero_armours_light_tunic_unique_water_female	3k_main_hero_light_tunic_unique								false	-1		
+ep_ancillary_sima_ai_armour_unique				ep_hero_sima_ai_unique								false	-1		
+ep_ancillary_sima_jiong_armour_unique				ep_hero_sima_jiong_unique								false	-1		
+ep_ancillary_sima_liang_armour_unique				ep_hero_sima_liang_unique								false	-1		
+ep_ancillary_sima_lun_armour_unique				ep_hero_sima_lun_unique								false	-1		
+ep_ancillary_sima_wei_armour_unique				ep_hero_sima_wei_unique								false	-1		
+ep_ancillary_sima_ying_armour_unique				ep_hero_sima_ying_unique								false	-1		
+ep_ancillary_sima_yong_armour_unique				ep_hero_sima_yong_unique								false	-1		
+ep_ancillary_sima_yue_armour_unique				ep_hero_sima_yue_unique								false	-1		
+ep_dyn_ancillary_armour_cao_caos_armour_unique	romance			ep_dyn_hero_cao_cao_unique								false	-1		
+ep_dyn_ancillary_armour_dian_weis_armour_unique	romance			ep_dyn_hero_dian_wei_unique								false	-1		
+ep_dyn_ancillary_armour_dong_zhuos_armour_unique	romance			ep_dyn_hero_dong_zhuo_unique								false	-1		
+ep_dyn_ancillary_armour_gan_nings_armour_unique	romance			ep_dyn_hero_gan_ning_unique								false	-1		
+ep_dyn_ancillary_armour_gongsun_zans_armour_unique	romance			ep_dyn_hero_gongsun_zan_unique								false	-1		
+ep_dyn_ancillary_armour_guan_yus_armour_unique	romance	3k_main_hero_wood_guan_yu_romance		ep_dyn_hero_guan_yu_unique								false	-1		
+ep_dyn_ancillary_armour_han_suis_armour_unique	romance			ep_dyn_hero_han_sui_unique								false	-1		
+ep_dyn_ancillary_armour_huang_zhongs_armour_unique	romance			ep_dyn_hero_huang_zhong_unique								false	-1		
+ep_dyn_ancillary_armour_kong_rongs_armour_unique	romance			ep_dyn_hero_kong_rong_unique								false	-1		
+ep_dyn_ancillary_armour_lady_suns_armour_unique	romance			ep_dyn_hero_lady_sun_unique								false	-1		
+ep_dyn_ancillary_armour_liu_beis_armour_unique	romance	3k_main_hero_earth_liu_bei_romance		ep_dyn_hero_liu_bei_unique								false	-1		
+ep_dyn_ancillary_armour_liu_biaos_armour_unique	romance			ep_dyn_hero_liu_biao_unique								false	-1		
+ep_dyn_ancillary_armour_liu_zhangs_armour_unique	romance			ep_dyn_hero_liu_zhang_unique								false	-1		
+ep_dyn_ancillary_armour_lu_bus_armour_unique	romance	3k_main_hero_fire_lu_bu_romance		ep_dyn_hero_lu_bu_unique								false	-1		
+ep_dyn_ancillary_armour_ma_chaos_armour_unique	romance			ep_dyn_hero_ma_chao_unique								false	-1		
+ep_dyn_ancillary_armour_ma_tengs_armour_unique	romance			ep_dyn_hero_ma_teng_unique								false	-1		
+ep_dyn_ancillary_armour_sima_yis_armour_unique	romance			ep_dyn_hero_sima_yi_unique								false	-1		
+ep_dyn_ancillary_armour_sun_ces_armour_unique	romance			ep_dyn_hero_sun_ce_unique								false	-1		
+ep_dyn_ancillary_armour_sun_jians_armour_unique	romance			ep_dyn_hero_sun_jian_unique								false	-1		
+ep_dyn_ancillary_armour_sun_quans_armour_unique	romance			ep_dyn_hero_sun_quan_unique								false	-1		
+ep_dyn_ancillary_armour_taishi_cis_armour_unique	romance			ep_dyn_hero_taishi_ci_unique								false	-1		
+ep_dyn_ancillary_armour_tao_qians_armour_unique	romance			ep_dyn_hero_tao_qian_unique								false	-1		
+ep_dyn_ancillary_armour_xiahou_duns_armour_unique	romance	3k_main_hero_wood_xiahou_dun_romance		ep_dyn_hero_xiahou_dun_unique								false	-1		
+ep_dyn_ancillary_armour_xiahou_yuans_armour_unique	romance			ep_dyn_hero_xiahou_yuan_unique								false	-1		
+ep_dyn_ancillary_armour_xu_chus_armour_unique	romance			ep_dyn_hero_xu_chu_unique								false	-1		
+ep_dyn_ancillary_armour_xu_huangs_armour_unique	romance			ep_dyn_hero_xu_huang_unique								false	-1		
+ep_dyn_ancillary_armour_yuan_shaos_armour_unique	romance			ep_dyn_hero_yuan_shao_unique								false	-1		
+ep_dyn_ancillary_armour_yuan_shus_armour_unique	romance			ep_dyn_hero_yuan_shu_unique								false	-1		
+ep_dyn_ancillary_armour_yue_jins_armour_unique	romance			ep_dyn_hero_yue_jin_unique								false	-1		
+ep_dyn_ancillary_armour_zhang_feis_armour_unique	romance			ep_dyn_hero_zhang_fei_unique								false	-1		
+ep_dyn_ancillary_armour_zhang_liaos_armour_unique	romance			ep_dyn_hero_zhang_liao_unique								false	-1		
+ep_dyn_ancillary_armour_zhang_yans_armour_unique	romance			ep_dyn_hero_zhang_yan_unique								false	-1		
+ep_dyn_ancillary_armour_zhao_yuns_armour_unique	romance			ep_dyn_hero_zhao_yun_unique								false	-1		
+ep_dyn_ancillary_armour_zheng_jiangs_armour_unique	romance			ep_dyn_hero_zheng_jiang_unique								false	-1		
+ep_dyn_ancillary_armour_zhou_yus_armour_unique	romance	3k_main_hero_water_zhou_yu_romance		ep_dyn_hero_zhou_yu_unique								false	-1		
+ep_dyn_ancillary_armour_zhuge_liangs_armour_unique	romance			ep_dyn_hero_zhuge_liang_unique								false	-1		
+ep_dyn_ancillary_mount_black_elite		3k_main_set_hero_mounts_chinese_horse_black_unique						ep_dyn_hero_earth_liu_biao_mount				false	-1		
+ep_dyn_ancillary_mount_brown_elite		3k_main_set_hero_mounts_chinese_horse_brown_unique						ep_dyn_hero_earth_liu_biao_mount				false	-1		
+ep_dyn_ancillary_mount_grey_elite		3k_main_set_hero_mounts_chinese_horse_grey_unique						ep_dyn_hero_earth_liu_biao_mount				false	-1		
+ep_dyn_ancillary_mount_red_elite		3k_main_set_hero_mounts_chinese_horse_red_unique						ep_dyn_hero_earth_liu_biao_mount				false	-1		
+ep_dyn_ancillary_mount_red_hare		3k_main_set_hero_mounts_chinese_horse_red_hare						ep_dyn_hero_fire_lu_bu_mount				false	-1		
+ep_dyn_ancillary_mount_shadow_runner		3k_main_set_hero_mounts_chinese_horse_shadow_runner						ep_dyn_hero_earth_cao_cao_mount				false	-1		
+ep_dyn_ancillary_mount_white_elite		3k_main_set_hero_mounts_chinese_horse_white_unique						ep_dyn_hero_earth_liu_biao_mount				false	-1		
+ep_dyn_ancillary_weapon_axes_of_the_bandit_queen	romance	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique	3k_main_set_hero_weapons_chinese_dw_axe_red_sisters_unique		ep_dyn_hero_dw095_red_sisters_unique				cavalry_dw095axe_hero			false	-1		
+ep_dyn_ancillary_weapon_blade_of_xiang_yu	romance	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique	3k_main_set_hero_weapons_chinese_1h_sword_blade_of_xiang_yu_unique		ep_dyn_hero_1h095_blade_of_xiang_yu_unique				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_bow_huang_zhong	romance	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique	3k_main_set_hero_weapons_chinese_bow_huang_zhong_unique				ep_dyn_hero_bow_huang_zhong_unique					false	-1		
+ep_dyn_ancillary_weapon_bow_taishi_ci	romance	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique	3k_main_set_hero_weapons_chinese_bow_taishi_ci_unique				ep_dyn_hero_bow_taishi_ci_unique					false	-1		
+ep_dyn_ancillary_weapon_ceremonial_sword_unique	romance	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional	3k_main_set_hero_weapons_chinese_1h_sword_single_edge_exceptional		ep_dyn_hero_1h095_sword_single_edge_unique				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_cleaver_of_mountains_unique	romance	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique	3k_main_set_hero_weapons_chinese_2h_battleaxe_cleaver_of_mountains_unique		ep_dyn_hero_2h175_cleaver_of_mountains_unique				cavalry_2h175axe_hero			false	-1		
+ep_dyn_ancillary_weapon_composite_bow_unique	romance	3k_main_set_hero_weapons_chinese_bow_composite_unique	3k_main_set_hero_weapons_chinese_bow_composite_unique				ep_dyn_hero_bow_composite_unique					false	-1		
+ep_dyn_ancillary_weapon_double_edged_sword_unique	romance	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique	3k_main_set_hero_weapons_chinese_1h_sword_double_edge_unique		ep_dyn_hero_1h095_sword_double_edge_unique				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_dual_axes_exceptional	romance	3k_main_set_hero_weapons_chinese_dw_axe_exceptional	3k_main_set_hero_weapons_chinese_dw_axe_exceptional		ep_dyn_hero_dw095_axe_exceptional				cavalry_dw095axe_hero			false	-1		
+ep_dyn_ancillary_weapon_dual_short_ji_exceptional	romance	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_dw_mini_ji_exceptional		ep_dyn_hero_dw095_short_ji_exceptional				cavalry_dw095axe_hero			false	-1		
+ep_dyn_ancillary_weapon_giant_mace_unique	romance	3k_main_set_hero_weapons_chinese_2h_mace_giantsbane_unique	3k_main_set_hero_weapons_chinese_2h_mace_giantsbane_unique		ep_dyn_hero_2h175_giant_mace_unique				cavalry_2h175axe_hero			false	-1		
+ep_dyn_ancillary_weapon_green_dragon_crescent_blade	romance	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique	3k_main_set_hero_weapons_chinese_2h_glavie_green_dragon_sabre_unique		ep_dyn_hero_2h175_green_dragon_sabre_unique				cavalry_2h175_hero			false	-1		
+ep_dyn_ancillary_weapon_ma_su	romance	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique	3k_main_set_hero_weapons_chinese_2h_spear_ma_su_unique		ep_dyn_hero_2h175_ma_su_unique				cavalry_2h175_hero			false	-1		
+ep_dyn_ancillary_weapon_serpent_spear	romance	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique	3k_main_set_hero_weapons_chinese_2h_serpent_spear_unique		ep_dyn_hero_2h175_serpent_spear_unique				cavalry_2h175_hero			false	-1		
+ep_dyn_ancillary_weapon_short_ji_exceptional	romance	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional	3k_main_set_hero_weapons_chinese_1h_mini_ji_exceptional		ep_dyn_hero_1h095_short_ji_exceptional				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_shuang_gu_jian	romance	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique	3k_main_set_hero_weapons_chinese_dw_sword_shuang_gu_jian_unique		ep_dyn_hero_dw095_shuang_gu_jian_unique				cavalry_dw095_hero			false	-1		
+ep_dyn_ancillary_weapon_the_blue_blade	romance	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique	3k_main_set_hero_weapons_chinese_1h_sword_blue_blade_unique		ep_dyn_hero_1h095_blue_blade_unique				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_trident_halberd	romance	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique	3k_main_set_hero_weapons_chinese_2h_halberd_sky_piercer_unique		ep_dyn_hero_2h175_sky_piercer_unique				cavalry_2h175_hero			false	-1		
+ep_dyn_ancillary_weapon_trust_of_god	romance	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique	3k_main_set_hero_weapons_chinese_1h_sword_trust_of_god_unique		ep_dyn_hero_1h095_trust_of_god_unique				cavalry_1h095_hero			false	-1		
+ep_dyn_ancillary_weapon_two_handed_spear_unique	romance	3k_main_set_hero_weapons_chinese_2h_spear_unique	3k_main_set_hero_weapons_chinese_2h_spear_unique		ep_dyn_hero_2h175_spear_unique				cavalry_2h175_hero			false	-1		

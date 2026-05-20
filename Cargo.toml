@@ -1,0 +1,346 @@
+[package]
+name = "ccd_reverse"
+version = "0.1.0"
+edition = "2021"
+description = "Reverse-engineer Total War: Three Kingdoms ceo_data.ccd into source TSV files"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+eframe = { version = "0.27", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+egui = "0.27"
+rfd = "0.14"
+open = "5"
+
+# ESF format support (vendored from rpfm_lib::files::esf — MIT-licensed,
+# see src/esf/LICENSE-RPFM.md for attribution).
+bitflags = { version = "2", features = ["std"] }
+byteorder = "1"
+encoding_rs = "0.8"
+getset = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_derive = "1"
+thiserror = "1"
+
+[dev-dependencies]
+pretty_assertions = "1"
+
+[[bin]]
+name = "ccd_reverse"
+path = "src/main.rs"
+
+# Desktop GUI for editing/merging .ccd files. See docs in
+# `memory/project-gui-after-encoders.md`.
+[[bin]]
+name = "ccd_editor"
+path = "src/bin/ccd_editor.rs"
+
+# Small standalone investigation binaries live in analysis/ and are built on demand:
+#   cargo run --bin hex_window -- <offset> <length>
+[[bin]]
+name = "hex_window"
+path = "analysis/hex_window.rs"
+
+[[bin]]
+name = "find_string"
+path = "analysis/find_string.rs"
+
+[[bin]]
+name = "dump_opcodes"
+path = "analysis/dump_opcodes.rs"
+
+[[bin]]
+name = "test_key_hash"
+path = "analysis/test_key_hash.rs"
+
+[[bin]]
+name = "check_entity"
+path = "analysis/check_entity.rs"
+
+[[bin]]
+name = "probe_trigger_behaviour"
+path = "analysis/probe_trigger_behaviour.rs"
+
+[[bin]]
+name = "find_pop_row"
+path = "analysis/find_pop_row.rs"
+
+[[bin]]
+name = "scan_c02e_variants"
+path = "analysis/scan_c02e_variants.rs"
+
+[[bin]]
+name = "probe_group_ceos"
+path = "analysis/probe_group_ceos.rs"
+
+[[bin]]
+name = "find_pop_row_2a"
+path = "analysis/find_pop_row_2a.rs"
+
+[[bin]]
+name = "probe_c0_2a_subblocks"
+path = "analysis/probe_c0_2a_subblocks.rs"
+
+[[bin]]
+name = "probe_c0_2a_mystery"
+path = "analysis/probe_c0_2a_mystery.rs"
+
+[[bin]]
+name = "probe_c0_2a_lists"
+path = "analysis/probe_c0_2a_lists.rs"
+
+[[bin]]
+name = "probe_c0_1c"
+path = "analysis/probe_c0_1c.rs"
+
+[[bin]]
+name = "probe_c0_20"
+path = "analysis/probe_c0_20.rs"
+
+[[bin]]
+name = "find_c0_15_row"
+path = "analysis/find_c0_15_row.rs"
+
+[[bin]]
+name = "probe_trailer"
+path = "analysis/probe_trailer.rs"
+
+[[bin]]
+name = "probe_string_pool"
+path = "analysis/probe_string_pool.rs"
+
+[[bin]]
+name = "probe_entity_slot_map"
+path = "analysis/probe_entity_slot_map.rs"
+
+[[bin]]
+name = "search_slot_index"
+path = "analysis/search_slot_index.rs"
+
+[[bin]]
+name = "search_slot_index_v2"
+path = "analysis/search_slot_index_v2.rs"
+
+[[bin]]
+name = "probe_gaps"
+path = "analysis/probe_gaps.rs"
+
+[[bin]]
+name = "probe_slot_13223"
+path = "analysis/probe_slot_13223.rs"
+
+[[bin]]
+name = "probe_rarity_strings"
+path = "analysis/probe_rarity_strings.rs"
+
+[[bin]]
+name = "experiment_autonomous_tsv"
+path = "analysis/experiment_autonomous_tsv.rs"
+
+[[bin]]
+name = "probe_payload_strings"
+path = "analysis/probe_payload_strings.rs"
+
+[[bin]]
+name = "probe_rarity_lockeys"
+path = "analysis/probe_rarity_lockeys.rs"
+
+[[bin]]
+name = "probe_node_lockeys"
+path = "analysis/probe_node_lockeys.rs"
+
+[profile.dev]
+opt-level = 1   # faster runtime on a 4MB scan, still cheap to compile
+
+[[bin]]
+name = "probe_c0_43"
+path = "analysis/probe_c0_43.rs"
+
+[[bin]]
+name = "probe_c0_43b"
+path = "analysis/probe_c0_43b.rs"
+
+[[bin]]
+name = "probe_c0_43c"
+path = "analysis/probe_c0_43c.rs"
+
+
+[[bin]]
+name = "probe_c0_45"
+path = "analysis/probe_c0_45.rs"
+
+[[bin]]
+name = "probe_c0_27"
+path = "analysis/probe_c0_27.rs"
+
+[[bin]]
+name = "probe_c0_27b"
+path = "analysis/probe_c0_27b.rs"
+
+[[bin]]
+name = "probe_c0_27c"
+path = "analysis/probe_c0_27c.rs"
+
+[[bin]]
+name = "probe_c0_27d"
+path = "analysis/probe_c0_27d.rs"
+
+[[bin]]
+name = "probe_c0_27e"
+path = "analysis/probe_c0_27e.rs"
+
+[[bin]]
+name = "probe_c0_36"
+path = "analysis/probe_c0_36.rs"
+
+[[bin]]
+name = "probe_c0_27_order"
+path = "analysis/probe_c0_27_order.rs"
+
+[[bin]]
+name = "probe_c0_27_hash"
+path = "analysis/probe_c0_27_hash.rs"
+
+[[bin]]
+name = "probe_c0_27_fnv"
+path = "analysis/probe_c0_27_fnv.rs"
+
+[[bin]]
+name = "strings"
+path = "analysis/strings.rs"
+
+[[bin]]
+name = "probe_c0_27_more_hashes"
+path = "analysis/probe_c0_27_more_hashes.rs"
+
+[[bin]]
+name = "make_b_test_ccd"
+path = "analysis/make_b_test_ccd.rs"
+
+[[bin]]
+name = "esf_smoke"
+path = "analysis/esf_smoke.rs"
+
+[[bin]]
+name = "probe_trailer_columns"
+path = "analysis/probe_trailer_columns.rs"
+
+[[bin]]
+name = "probe_c0_1c_block"
+path = "analysis/probe_c0_1c_block.rs"
+
+[[bin]]
+name = "probe_c0_1c_bits"
+path = "analysis/probe_c0_1c_bits.rs"
+
+[[bin]]
+name = "probe_c0_1c_ceo_bits"
+path = "analysis/probe_c0_1c_ceo_bits.rs"
+
+[[bin]]
+name = "probe_c0_20_groups"
+path = "analysis/probe_c0_20_groups.rs"
+
+[[bin]]
+name = "probe_c0_20_gap"
+path = "analysis/probe_c0_20_gap.rs"
+
+[[bin]]
+name = "probe_c0_15_gap"
+path = "analysis/probe_c0_15_gap.rs"
+
+[[bin]]
+name = "regen_ccd"
+path = "analysis/regen_ccd.rs"
+
+[[bin]]
+name = "regen_ccd_from_out"
+path = "analysis/regen_ccd_from_out.rs"
+
+[[bin]]
+name = "probe_c0_3a_layout"
+path = "analysis/probe_c0_3a_layout.rs"
+
+[[bin]]
+name = "probe_c0_3a_stage_const"
+path = "analysis/probe_c0_3a_stage_const.rs"
+
+[[bin]]
+name = "probe_c0_3a_order"
+path = "analysis/probe_c0_3a_order.rs"
+
+[[bin]]
+name = "probe_c0_3a_perm_mismatch"
+path = "analysis/probe_c0_3a_perm_mismatch.rs"
+
+[[bin]]
+name = "probe_c0_3a_stage_bytes"
+path = "analysis/probe_c0_3a_stage_bytes.rs"
+
+[[bin]]
+name = "probe_c0_3a_reencode"
+path = "analysis/probe_c0_3a_reencode.rs"
+
+[[bin]]
+name = "regen_ccd_synth"
+path = "analysis/regen_ccd_synth.rs"
+
+[[bin]]
+name = "diff_ccd_sections"
+path = "analysis/diff_ccd_sections.rs"
+
+[[bin]]
+name = "diff_ccd_bytes"
+path = "analysis/diff_ccd_bytes.rs"
+
+[[bin]]
+name = "bisect_ccd_shift"
+path = "analysis/bisect_ccd_shift.rs"
+
+[[bin]]
+name = "probe_c0_3a_order_const"
+path = "analysis/probe_c0_3a_order_const.rs"
+
+[[bin]]
+name = "find_failing_stage"
+path = "analysis/find_failing_stage.rs"
+
+[[bin]]
+name = "find_missing_strings"
+path = "analysis/find_missing_strings.rs"
+
+[[bin]]
+name = "check_diff_pattern"
+path = "analysis/check_diff_pattern.rs"
+
+[[bin]]
+name = "diff_by_section"
+path = "analysis/diff_by_section.rs"
+
+[[bin]]
+name = "regen_tup"
+path = "analysis/regen_tup.rs"
+
+[[bin]]
+name = "regen_nanman"
+path = "analysis/regen_nanman.rs"
+
+[[bin]]
+name = "debug_nanman_c0_45"
+path = "analysis/debug_nanman_c0_45.rs"
+
+[[bin]]
+name = "find_entity"
+path = "analysis/find_entity.rs"
+
+[[bin]]
+name = "debug_tup_c0_27"
+path = "analysis/debug_tup_c0_27.rs"
+
+[[bin]]
+name = "compare_tup_semantic"
+path = "analysis/compare_tup_semantic.rs"
+
+[[bin]]
+name = "compare_tup_c0_2a"
+path = "analysis/compare_tup_c0_2a.rs"
